@@ -383,8 +383,18 @@
       "id": "carrossel-127",
       "quando": "2026-11-29 13:00",
       "tema": "VENDA Black Friday (jogo): jogo-habilidades",
-      "status": "pendente",
-      "regra": "carrossel-30"
+      "status": "publicado",
+      "regra": "carrossel-30",
+      "instagram": {
+        "id": "18135810628836422",
+        "link": "https://www.instagram.com/p/DgVNa_Cle0Y/",
+        "em": "2026-11-29 13:00"
+      },
+      "facebook": {
+        "id": "1522281487990574_1794985825764937",
+        "link": "https://www.facebook.com/1522281487990574_1794985825764937",
+        "em": "2026-11-29 13:00"
+      }
     },
     {
       "id": "carrossel-128",
