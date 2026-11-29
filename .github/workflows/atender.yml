@@ -10,7 +10,7 @@ name: Atender NEX.IA
 on:
   workflow_dispatch: {}
   schedule:
-    - cron: "17 14,22 * * *"   # reserva: 11h17 e 19h17 de Brasília
+    - cron: "*/15 10-23,0-1 * * *"   # a cada ~15 min, 7h às 22h de Brasília (repo público: minutos grátis; o GitHub pode atrasar)
 
 concurrency:
   group: atender-nexia

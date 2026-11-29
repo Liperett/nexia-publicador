@@ -10,7 +10,7 @@ on:
     branches: [main]
     paths: ["publicador/agenda.json"]
   schedule:
-    - cron: "0 13 * * *"   # reserva: 10h de Brasília
+    - cron: "*/20 * * * *"   # a cada ~20 min (repo público: minutos grátis; o GitHub pode atrasar)
 
 concurrency:
   group: publicar-nexia
