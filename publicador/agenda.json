@@ -400,8 +400,18 @@
       "id": "carrossel-128",
       "quando": "2026-11-29 17:00",
       "tema": "VENDA Black Friday (visual NEX.IA): bf-para-quem-e",
-      "status": "pendente",
-      "regra": "carrossel-30"
+      "status": "publicado",
+      "regra": "carrossel-30",
+      "instagram": {
+        "id": "18145777210622001",
+        "link": "https://www.instagram.com/p/DgVo5QzDbpG/",
+        "em": "2026-11-29 17:00"
+      },
+      "facebook": {
+        "id": "1522281487990574_1795198755743644",
+        "link": "https://www.facebook.com/1522281487990574_1795198755743644",
+        "em": "2026-11-29 17:00"
+      }
     },
     {
       "id": "carrossel-129",
