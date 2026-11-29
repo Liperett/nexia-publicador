@@ -1,0 +1,54 @@
+# Publicação automática da NEX.IA na nuvem (funciona com o PC desligado).
+# Disparo principal: cron-job.org chama a API do GitHub (workflow_dispatch) todo dia às 6h de Brasília.
+# O agendador do próprio GitHub atrasa horas ou pula execuções, por isso fica só como reserva às 10h.
+# Publica no máximo 1 post por execução: o primeiro da agenda que está pendente e cujo horário já passou.
+name: Publicar NEX.IA
+
+on:
+  workflow_dispatch: {}   # chamado pelo cron-job.org (e pelo botão "Run workflow")
+  push:                    # rotina diária de notícia: ao subir a agenda, publica o que já venceu (14/11/2026)
+    branches: [main]
+    paths: ["publicador/agenda.json"]
+  schedule:
+    - cron: "0 13 * * *"   # reserva: 10h de Brasília
+
+concurrency:
+  group: publicar-nexia
+  cancel-in-progress: false
+
+permissions:
+  contents: write   # para salvar o status da agenda de volta no repositório
+
+jobs:
+  publicar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - run: pip install -r publicador/requirements.txt
+
+      - name: Publicar posts pendentes
+        env:
+          NEXIA_PAGE_TOKEN: ${{ secrets.NEXIA_PAGE_TOKEN }}
+          NEXIA_IG_ID: ${{ secrets.NEXIA_IG_ID }}
+        run: python publicador/publicar.py agenda
+
+      - name: Salvar status da agenda
+        if: always()
+        run: |
+          git config user.name "nexia-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add publicador/agenda.json
+          if ! git diff --cached --quiet; then
+            git commit -m "agenda: status de publicação"
+            # O main pode ter andado durante a execução (push do Luis ou outra rodada): atualiza e tenta de novo.
+            for i in 1 2 3 4; do
+              git pull --rebase -X theirs origin main && git push && break
+              echo "push recusado (tentativa $i), tentando de novo"; sleep 5
+            done
+          fi

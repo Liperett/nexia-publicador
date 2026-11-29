@@ -1,0 +1,928 @@
+{
+  "_como_funciona": "Para cada post: se um comentário tiver uma das 'palavras' (sem diferenciar acento ou maiúscula), a página responde com uma das 'respostas', alternando entre elas. {u} vira @usuario no Instagram e o primeiro nome no Facebook. Em 'numeros', a resposta depende do número comentado. Se 'direct_ativo' for true e a Meta permitir, a pessoa recebe o 'direct' em mensagem privada e o comentário recebe uma das 'publica_apos_direct'. Se o direct falhar, vale a resposta pública normal.",
+  "direct_ativo": true,
+  "publica_apos_direct": [
+    "{u} Te mandei no direct! 📩",
+    "{u} Acabei de te chamar no direct 😉",
+    "{u} Olha o seu direct! 📩"
+  ],
+  "carrossel-01": {
+    "palavras": [
+      "AUTOMACAO",
+      "AUTOMACOES"
+    ],
+    "respostas": [
+      "{u} Bora! 🚀 O primeiro passo é escolher UMA tarefa que se repete toda semana na sua empresa. Me chama no direct contando o seu ramo que eu te mostro qual automação traz resultado mais rápido para você.",
+      "{u} Show! ⚡ Anota a dica: comece pela tarefa que mais toma tempo da equipe. Me manda no direct o seu segmento que eu te mostro como automatizar isso com o Claude."
+    ],
+    "direct": "Oi! Aqui é da NEX.IA 👋 Obrigado por comentar no post das automações! Aqui vai um roteiro rápido para começar:\n\n1️⃣ Liste as tarefas que se repetem toda semana\n2️⃣ Anote quanto tempo cada uma leva\n3️⃣ Escolha a que mais toma tempo e é mais simples de explicar\n4️⃣ Escreva o passo a passo dela\n\nMe conta aqui: qual é o seu ramo e qual tarefa você escolheria? Com isso eu te mostro como automatizar ela com o Claude. 🚀"
+  },
+  "carrossel-02": {
+    "palavras": [
+      "QUAL"
+    ],
+    "respostas": [
+      "{u} Regra rápida: se a tarefa é FAZER (organizar, escrever, analisar), comece pelo Cowork. Se é CRIAR algo que roda sozinho, é o Code. Me chama no direct com o seu processo que eu te digo por onde começar. 😉",
+      "{u} Boa pergunta! 🤔 Me conta no direct qual tarefa você quer tirar das costas da equipe que eu te indico se é caso de Cowork, de Code ou dos dois."
+    ],
+    "direct": "Oi! Aqui é da NEX.IA 👋 Obrigado por comentar no post sobre Cowork e Code!\n\n🖥️ Cowork: para FAZER o trabalho (organizar arquivos, escrever, analisar planilhas, preparar relatórios)\n⚙️ Code: para CRIAR algo que roda sozinho (painéis, integrações, rotinas automáticas)\n\nMe conta aqui qual tarefa você quer tirar das costas da equipe, que eu te digo se é caso de Cowork, de Code ou dos dois. 😉"
+  },
+  "carrossel-03": {
+    "palavras": [
+      "PROMPTS",
+      "PROMPT"
+    ],
+    "respostas": [
+      "{u} Bônus para você 🎁: comece todo pedido com \"Você é [função] de uma empresa de [ramo] e o objetivo é [resultado]\". Me chama no direct com o seu ramo que eu monto prompts sob medida para o seu negócio.",
+      "{u} Bora! ✍️ Me manda no direct o seu ramo e a tarefa que mais toma tempo aí que eu te passo prompts prontos para ela."
+    ],
+    "direct": "Oi! Aqui é da NEX.IA 👋 Obrigado por comentar no post dos prompts! Um bônus que não coube no post 🎁\n\nUse sempre esta estrutura:\n• Quem é você: \"Sou dono de uma [tipo de empresa] com [x] funcionários\"\n• O que quer: \"Preciso de [tarefa]\"\n• Para quem: \"O público é [cliente]\"\n• Formato: \"Responda em [tabela/lista/e-mail]\"\n\nMe conta o seu ramo e a tarefa que mais toma tempo aí, que eu te mando prompts sob medida. ✍️"
+  },
+  "carrossel-04": {
+    "palavras": [
+      "RELATORIO",
+      "RELATORIOS"
+    ],
+    "respostas": [
+      "{u} Boa! 📊 Me conta no direct qual relatório toma mais tempo aí (vendas, financeiro, estoque…) que eu te mostro como deixá-lo automático.",
+      "{u} Esse é um dos ganhos mais rápidos! ⏱️ Me chama no direct dizendo de onde vêm os dados do relatório que eu te mostro como automatizar."
+    ],
+    "direct": "Oi! Aqui é da NEX.IA 👋 Obrigado por comentar no post do relatório de sexta! 📊\n\nPara automatizar um relatório, eu preciso saber 3 coisas:\n1️⃣ De onde vêm os dados (sistema, planilha, e-mail…)\n2️⃣ Quais números aparecem nele\n3️⃣ Para quem ele vai e com que frequência\n\nMe responde essas 3 aqui, que eu te mostro como deixar esse relatório pronto sozinho."
+  },
+  "carrossel-05": {
+    "palavras": [
+      "IA"
+    ],
+    "respostas": [
+      "{u} Bora começar certo! ✅ Primeiro passo: escreva o passo a passo de UM processo antes de levar para a IA. Me chama no direct que eu te ajudo a escolher qual.",
+      "{u} Show! 🚀 Me conta no direct o seu ramo e o que você já tentou com IA que eu te mostro o caminho mais seguro para começar."
+    ],
+    "direct": "Oi! Aqui é da NEX.IA 👋 Obrigado por comentar no post sobre os erros com IA! ✅\n\nO caminho seguro para começar:\n• Escolha UM processo que já funciona\n• Escreva o passo a passo\n• Defina o que pode e o que não pode ir para a IA\n• Teste, meça o tempo economizado e só depois expanda\n\nMe conta o seu ramo e o que você já tentou com IA, que eu te ajudo a achar o primeiro passo."
+  },
+  "carrossel-06": {
+    "palavras": [
+      "CLINICA",
+      "CONSULTORIO"
+    ],
+    "respostas": [
+      "{u} Que bom! 🩺 Na maioria das clínicas, o ganho mais rápido está na confirmação de consultas e na recuperação de faltas. Me chama no direct que eu te mostro como aplicar aí, com todo o cuidado com a LGPD.",
+      "{u} Bora! 📅 Me conta no direct a especialidade e o tamanho da equipe da recepção que eu te mostro quais tarefas a IA pode assumir primeiro."
+    ],
+    "direct": "Oi! Aqui é da NEX.IA 👋 Obrigado por comentar no post das clínicas! 🩺\n\nOs ganhos mais rápidos costumam ser:\n📅 Confirmação de consultas (menos faltas)\n🔁 Reagendamento de quem faltou\n💬 Respostas para as dúvidas frequentes\n\nTudo com cuidado com a LGPD e sem mexer na parte clínica. Me conta a especialidade e como a agenda é controlada hoje, que eu te mostro por onde começar."
+  },
+  "carrossel-07": {
+    "palavras": [
+      "DIAGNOSTICO"
+    ],
+    "respostas": [
+      "{u} Perfeito! 🧭 Me manda no direct o seu ramo e as 3 tarefas que mais tomam tempo da equipe que eu te mostro por onde começar.",
+      "{u} Bora! 📋 Me chama no direct que a gente olha juntos os processos da sua empresa e define o primeiro passo."
+    ],
+    "direct": "Oi! Aqui é da NEX.IA 👋 Obrigado por comentar no post do método de implantação! 🧭\n\nPara um diagnóstico inicial, me responde aqui:\n1️⃣ Qual é o ramo da empresa?\n2️⃣ Quantas pessoas trabalham aí?\n3️⃣ Quais são as 3 tarefas que mais tomam tempo da equipe?\n\nCom isso eu te mostro qual processo tem o maior ganho para começar."
+  },
+  "carrossel-08": {
+    "palavras": [
+      "LOJA"
+    ],
+    "respostas": [
+      "{u} Bora! 🛍️ Me conta no direct o que mais trava aí: cadastro de produtos, atendimento ou estoque? Com isso eu te mostro a automação certa para a sua loja.",
+      "{u} Show! 📦 Me chama no direct dizendo se a loja é física, online ou as duas que eu te mostro por onde começar."
+    ],
+    "direct": "Oi! Aqui é da NEX.IA 👋 Obrigado por comentar no post das lojas! 🛍️\n\nMe conta aqui:\n• A loja é física, online ou as duas?\n• O que mais trava hoje: cadastro de produtos, atendimento ou estoque?\n\nCom isso eu te mostro a automação que traz resultado mais rápido para a sua loja."
+  },
+  "carrossel-09": {
+    "palavras": [
+      "CONTABIL",
+      "CONTABILIDADE"
+    ],
+    "respostas": [
+      "{u} Show! 📑 Me chama no direct contando quantos clientes o escritório atende e onde está o maior gargalo do fechamento que eu te mostro como a IA entra no processo.",
+      "{u} Bora! 🗂️ Me conta no direct como os documentos chegam hoje (e-mail, WhatsApp, portal…) que eu te mostro como organizar tudo automaticamente."
+    ],
+    "direct": "Oi! Aqui é da NEX.IA 👋 Obrigado por comentar no post sobre contabilidade! 📑\n\nPara ver onde a IA entra no seu fechamento, me conta:\n• Quantos clientes o escritório atende?\n• Por onde chegam os documentos (e-mail, WhatsApp, portal)?\n• Qual etapa do fim do mês mais atrasa?\n\nCom isso eu te mostro como organizar e cobrar tudo automaticamente, com o sigilo que a área exige."
+  },
+  "carrossel-10": {
+    "palavras": [
+      "RESTAURANTE"
+    ],
+    "respostas": [
+      "{u} Bora descobrir essa margem! 🍽️ Me chama no direct que eu te mostro como montar a análise de custo por prato com as suas fichas e notas.",
+      "{u} Show! 💰 Me conta no direct quantos pratos tem o cardápio e se vocês já têm ficha técnica que eu te mostro o próximo passo."
+    ],
+    "direct": "Oi! Aqui é da NEX.IA 👋 Obrigado por comentar no post dos restaurantes! 🍽️\n\nPara calcular a margem real de cada prato, você vai precisar de:\n📋 As fichas técnicas (ou as receitas com as quantidades)\n🧾 As notas de compra do último mês\n\nMe conta quantos pratos tem o cardápio e se vocês já têm ficha técnica, que eu te mostro o próximo passo."
+  },
+  "carrossel-11": {
+    "palavras": [
+      "IMOVEL",
+      "IMOVEIS"
+    ],
+    "respostas": [
+      "{u} Show! 🏡 Me chama no direct contando como vocês controlam os leads hoje (planilha, CRM, WhatsApp…) que eu te mostro como automatizar o follow-up.",
+      "{u} Bora! 🔑 Me conta no direct quantos corretores tem a equipe que eu te mostro como nenhum lead ficar sem retorno."
+    ],
+    "direct": "Oi! Aqui é da NEX.IA 👋 Obrigado por comentar no post das imobiliárias! 🏡\n\nMe conta aqui:\n• Quantos corretores tem a equipe?\n• Onde vocês controlam os leads hoje (planilha, CRM, WhatsApp)?\n\nCom isso eu te mostro como automatizar o follow-up para nenhum lead ficar sem retorno."
+  },
+  "carrossel-12": {
+    "palavras": [
+      "SKILL",
+      "SKILLS"
+    ],
+    "respostas": [
+      "{u} Boa! 🔁 Pense em uma tarefa que você explica toda semana do mesmo jeito: essa é a sua primeira Skill. Me chama no direct que eu te ajudo a montar.",
+      "{u} Bora! 🧩 Me conta no direct qual entrega precisa sair sempre no mesmo padrão aí que eu te mostro como virar uma Skill."
+    ],
+    "direct": "Oi! Aqui é da NEX.IA 👋 Obrigado por comentar no post das Skills! 🔁\n\nUma boa primeira Skill é aquela tarefa que você explica toda semana do mesmo jeito: proposta comercial, relatório, post, resposta ao cliente…\n\nMe conta qual é a sua, que eu te ajudo a transformar ela em uma Skill."
+  },
+  "carrossel-13": {
+    "palavras": [
+      "CONECTAR"
+    ],
+    "respostas": [
+      "{u} Bora! 🔌 Me conta no direct quais ferramentas vocês usam no dia a dia (e-mail, agenda, Drive, CRM…) que eu te mostro o que dá para conectar.",
+      "{u} Show! 📎 Me chama no direct com a rotina que mais depende de e-mail e agenda aí que eu te mostro como o Claude assume essa parte."
+    ],
+    "direct": "Oi! Aqui é da NEX.IA 👋 Obrigado por comentar no post dos conectores! 🔌\n\nMe conta quais ferramentas vocês usam no dia a dia (e-mail, agenda, Drive, CRM, Notion…) e qual rotina mais depende delas.\n\nCom isso eu te mostro o que dá para conectar ao Claude e automatizar primeiro."
+  },
+  "carrossel-14": {
+    "numeros": {
+      "1": "{u} O mito nº 1 é o mais comum! 🏢 Hoje um pequeno negócio usa a mesma IA de uma multinacional. Quer ver como aplicar no seu? Me chama no direct. 😉",
+      "2": "{u} Esse engana muita gente! 💡 Quem conhece bem o processo já tem o mais importante: é só descrever em português. Me chama no direct que eu te mostro.",
+      "3": "{u} A IA tira o repetitivo da equipe, e as pessoas passam a cuidar do que exige gente. 🤝 Quer ver na prática? Me chama no direct.",
+      "4": "{u} Começando por UM processo, o resultado aparece em dias. ⚡ Me chama no direct que eu te ajudo a escolher qual."
+    },
+    "direct": "Oi! Aqui é da NEX.IA 👋 Obrigado por comentar no post dos mitos sobre IA! 💡\n\nA verdade é que dá para começar pequeno: um processo, uma assinatura e resultado em dias.\n\nMe conta o seu ramo e qual tarefa você mais gostaria de tirar da sua rotina, que eu te mostro como a IA resolve isso na prática."
+  },
+  "carrossel-15": {
+    "palavras": [
+      "ATENDIMENTO"
+    ],
+    "respostas": [
+      "{u} Bora! 💬 Primeiro passo: liste as 20 perguntas que mais chegam. Me chama no direct que eu te ajudo a montar a base de respostas da sua empresa.",
+      "{u} Show! ⚡ Me conta no direct por onde os clientes mais falam com vocês (WhatsApp, Instagram, e-mail…) que eu te mostro como padronizar o atendimento."
+    ],
+    "direct": "Oi! Aqui é da NEX.IA 👋 Obrigado por comentar no post sobre atendimento! 💬\n\nPrimeiro passo para montar a sua base de respostas: liste as 20 perguntas que mais chegam, com a resposta ideal de cada uma.\n\nMe conta por onde os clientes mais falam com vocês (WhatsApp, Instagram, e-mail) e quantas mensagens chegam por dia, que eu te mostro como padronizar e agilizar o atendimento."
+  },
+  "carrossel-16": {
+    "palavras": [
+      "COMECAR"
+    ],
+    "respostas": [
+      "{u} Bora! 🚀 O primeiro passo é escolher UMA tarefa repetitiva e medir o tempo dela. Me chama no direct contando o seu ramo que eu te ajudo a escolher.",
+      "{u} Show! ⚡ Me conta no direct qual tarefa mais toma tempo aí que eu te mostro como começar com IA."
+    ],
+    "direct": "Oi! Aqui é da NEX.IA 👋 Obrigado por comentar no post sobre os pequenos negócios e a IA! 🚀\n\nO caminho mais simples: escolha 1 tarefa repetitiva, escreva o passo a passo e meça o tempo antes e depois.\n\nMe conta o seu ramo e qual tarefa mais toma tempo, que eu te ajudo a escolher a primeira."
+  },
+  "carrossel-17": {
+    "palavras": [
+      "VENDAS"
+    ],
+    "respostas": [
+      "{u} Bora vender mais! 💼 Me chama no direct contando o que você vende e como os clientes chegam hoje que eu te mostro por onde a IA entra.",
+      "{u} Show! 📈 Me conta no direct onde as vendas travam (prospecção, proposta ou retorno) que eu te mostro o primeiro passo."
+    ],
+    "direct": "Oi! Aqui é da NEX.IA 👋 Obrigado por comentar no post sobre vendas com IA! 💼\n\nMe conta aqui:\n• O que você vende e para quem?\n• Onde trava: prospecção, proposta ou retorno ao cliente?\n\nCom isso eu te mostro por onde começar no seu comercial."
+  },
+  "carrossel-18": {
+    "palavras": [
+      "DOCS",
+      "DOC"
+    ],
+    "respostas": [
+      "{u} Boa! 📄 Me chama no direct dizendo se a sua equipe usa mais Docs, Sheets ou Slides que eu te mostro o que dá para automatizar.",
+      "{u} Show! 🔧 Me conta no direct qual documento ou planilha dá mais trabalho aí que eu te mostro como o Claude ajuda."
+    ],
+    "direct": "Oi! Aqui é da NEX.IA 👋 Obrigado por comentar no post sobre o Claude no Google Docs, Sheets e Slides! 📄\n\nPara testar com segurança: comece numa cópia, peça uma mudança pequena e confira antes de aprovar.\n\nMe conta qual arquivo dá mais trabalho na sua rotina, que eu te mostro como aplicar."
+  },
+  "carrossel-19": {
+    "palavras": [
+      "FINANCEIRO"
+    ],
+    "respostas": [
+      "{u} Bora! 💰 Me chama no direct contando como o financeiro funciona hoje (planilha, sistema, banco) que eu te mostro o que dá para automatizar.",
+      "{u} Show! 📊 Me conta no direct qual tarefa do financeiro mais toma tempo que eu te mostro o primeiro passo."
+    ],
+    "direct": "Oi! Aqui é da NEX.IA 👋 Obrigado por comentar no post sobre o financeiro com IA! 💰\n\nMe conta aqui:\n• Onde ficam os dados hoje (planilha, sistema, banco)?\n• Qual tarefa mais toma tempo: fluxo de caixa, cobrança ou conciliação?\n\nCom isso eu te mostro o que automatizar primeiro. Lembrando: nunca envie senhas ou dados de cartão para a IA."
+  },
+  "carrossel-20": {
+    "palavras": [
+      "EQUIPE"
+    ],
+    "respostas": [
+      "{u} Bora! 👥 Me chama no direct contando o tamanho da equipe e o que mais atrapalha na rotina de pessoas que eu te mostro por onde começar.",
+      "{u} Show! 🧭 Me conta no direct se o maior desafio é contratar, treinar ou organizar a equipe que eu te ajudo."
+    ],
+    "direct": "Oi! Aqui é da NEX.IA 👋 Obrigado por comentar no post sobre IA no RH! 👥\n\nMe conta aqui:\n• Quantas pessoas tem na equipe?\n• O maior desafio é contratar, treinar ou organizar?\n\nCom isso eu te mostro o que a IA resolve e o que continua sendo decisão humana."
+  },
+  "carrossel-21": {
+    "palavras": [
+      "GOLPE"
+    ],
+    "respostas": [
+      "{u} Boa pergunta! 🔒 A regra de ouro: pediu dinheiro, sempre confirme por OUTRO canal. Me chama no direct que eu te passo um checklist de segurança para a equipe.",
+      "{u} Show! 🛡️ Me chama no direct que eu te mando um checklist simples contra golpes com voz e rosto falsos."
+    ],
+    "direct": "Oi! Aqui é da NEX.IA 👋 Obrigado por comentar no post sobre golpes com IA! 🔒\n\nChecklist rápido para a sua equipe:\n1️⃣ Pediu dinheiro ou troca de conta? Confirme por outro canal (ligue para o número que você já conhece)\n2️⃣ Combine uma palavra interna de validação\n3️⃣ Desconfie da urgência\n4️⃣ Treine a equipe por 10 minutos por mês\n\nMe conta o tamanho da sua equipe que eu te ajudo a montar as regras."
+  },
+  "carrossel-22": {
+    "palavras": [
+      "CONTEUDO"
+    ],
+    "respostas": [
+      "{u} Bora! 📅 Me chama no direct contando o seu ramo e a cidade que eu te mostro como montar o calendário do mês.",
+      "{u} Show! ✨ Me conta no direct qual rede social você mais usa que eu te mostro o método."
+    ],
+    "direct": "Oi! Aqui é da NEX.IA 👋 Obrigado por comentar no post sobre conteúdo com IA! 📅\n\nMe conta aqui:\n• Qual é o seu ramo e a sua cidade?\n• Em qual rede você mais posta?\n\nCom isso eu te ajudo a montar os 3 pilares e o calendário do mês."
+  },
+  "carrossel-23": {
+    "palavras": [
+      "PROPOSTA"
+    ],
+    "respostas": [
+      "{u} Bora! 📄 Me chama no direct contando o que você vende que eu te mostro como montar um modelo de proposta com IA.",
+      "{u} Show! ⚡ Me conta no direct quanto tempo você gasta por proposta hoje que eu te mostro o caminho."
+    ],
+    "direct": "Oi! Aqui é da NEX.IA 👋 Obrigado por comentar no post sobre propostas com IA! 📄\n\nMe conta aqui:\n• O que você vende?\n• Quantas propostas faz por semana e quanto tempo leva cada uma?\n\nCom isso eu te mostro como montar um modelo reutilizável."
+  },
+  "carrossel-24": {
+    "palavras": [
+      "SEGURANCA"
+    ],
+    "respostas": [
+      "{u} Ótima pergunta! 🔒 O básico: acesso mínimo, registro de tudo e aprovação humana. Me chama no direct que eu te ajudo a definir as regras da sua empresa.",
+      "{u} Show! 🛡️ Me conta no direct quais ferramentas a sua equipe usa que eu te mostro como dar acesso com segurança."
+    ],
+    "direct": "Oi! Aqui é da NEX.IA 👋 Obrigado por comentar no post sobre segurança com IA! 🔒\n\nAs 3 regras: acesso mínimo, registro de tudo e aprovação humana para dinheiro, contrato e cliente.\n\nMe conta quais ferramentas e dados a sua equipe usa, que eu te ajudo a definir as regras da sua empresa."
+  },
+  "carrossel-25": {
+    "palavras": [
+      "LGPD"
+    ],
+    "respostas": [
+      "{u} Boa! 🔒 Comece por 4 coisas: plano empresarial, anonimizar dados, regras escritas e registro de uso. Me chama no direct que eu te ajudo a montar.",
+      "{u} Show! 📜 Me conta no direct que tipo de dado a sua empresa trata que eu te mostro o que pode e o que não pode ir para a IA."
+    ],
+    "direct": "Oi! Aqui é da NEX.IA 👋 Obrigado por comentar no post sobre LGPD e IA! 🔒\n\nResumo: use plano empresarial, anonimize dados (Cliente A), escreva as regras e registre o uso.\n\nMe conta que tipo de dado a sua empresa trata, que eu te ajudo a separar o que pode do que não pode ir para a IA. (Orientação geral, não substitui um advogado.)"
+  },
+  "carrossel-26": {
+    "palavras": [
+      "RESULTADO"
+    ],
+    "respostas": [
+      "{u} Bora medir! 📈 A conta é (horas antes − horas depois) × vezes por mês × custo da hora. Me chama no direct que eu te ajudo com a sua.",
+      "{u} Show! 🧮 Me conta no direct qual tarefa você quer medir que eu monto a conta com você."
+    ],
+    "direct": "Oi! Aqui é da NEX.IA 👋 Obrigado por comentar no post sobre medir o resultado da IA! 📈\n\nMe conta aqui:\n• Qual tarefa você quer medir?\n• Quantas horas leva hoje e quantas vezes por mês?\n• Quanto custa a hora de quem faz?\n\nCom isso eu monto a conta com você."
+  },
+  "carrossel-27": {
+    "palavras": [
+      "STARTUP"
+    ],
+    "respostas": [
+      "{u} Bora! 🚀 Me chama no direct contando o que a sua startup faz que eu te mostro onde a IA pode acelerar.",
+      "{u} Show! 💡 Me conta no direct em que fase a sua startup está que eu te ajudo a priorizar o uso de IA."
+    ],
+    "direct": "Oi! Aqui é da NEX.IA 👋 Obrigado por comentar no post sobre o Claude for Startups! 🚀\n\nAs regras e a disponibilidade do programa estão no site oficial da Anthropic, confira lá.\n\nMe conta o que a sua startup faz e em que fase está, que eu te ajudo a priorizar onde a IA acelera mais."
+  },
+  "carrossel-28": {
+    "palavras": [
+      "DADOS"
+    ],
+    "respostas": [
+      "{u} Bora! 📊 Me chama no direct contando que dados você tem (planilha, sistema) que eu te mostro as perguntas certas para fazer.",
+      "{u} Show! 🔍 Me conta no direct qual decisão você quer tomar com os números que eu te ajudo."
+    ],
+    "direct": "Oi! Aqui é da NEX.IA 👋 Obrigado por comentar no post sobre perguntar aos seus dados! 📊\n\nMe conta aqui:\n• Onde ficam os seus dados (planilha, sistema)?\n• Qual decisão você quer tomar com eles?\n\nCom isso eu te mostro as perguntas certas e como pedir para a IA analisar."
+  },
+  "carrossel-29": {
+    "palavras": [
+      "ROTEIRO"
+    ],
+    "respostas": [
+      "{u} Bora! 🗓️ Me chama no direct contando o seu ramo e as tarefas que mais se repetem que eu te ajudo a montar o seu roteiro.",
+      "{u} Show! 🧭 Me conta no direct qual tarefa você escolheria como a primeira que eu te mostro o plano das 4 semanas."
+    ],
+    "direct": "Oi! Aqui é da NEX.IA 👋 Obrigado por comentar no post sobre o roteiro do primeiro mês com IA! 🗓️\n\nMe conta aqui:\n• Qual é o seu ramo?\n• Quais tarefas mais se repetem na semana?\n\nCom isso eu te ajudo a escolher a primeira tarefa e montar as 4 semanas."
+  },
+  "carrossel-30": {
+    "palavras": [
+      "QUERO"
+    ],
+    "respostas": [
+      "{u} Que bom! 🎓 Te mandei o link da Academia no direct.",
+      "{u} Bora! 🚀 Olha o seu direct que eu te mandei o link da Academia NEX.IA."
+    ],
+    "direct": "Oi! Aqui é da NEX.IA 👋 Que bom que você quer conhecer a Academia NEX.IA! 🎓\n\nAqui está a página com os módulos, a garantia de 7 dias e o pagamento:\nhttps://academianexia.ia.br\n\nPreço de lançamento: de R$ 97,00 por R$ 47,00 (promoção de Black Friday), com acesso vitalício e pagamento único (sem mensalidade).\n\nSe tiver qualquer dúvida, é só me responder por aqui. 🙂"
+  },
+  "carrossel-33": {
+    "palavras": [
+      "CONHECIMENTO"
+    ],
+    "respostas": [
+      "{u} Bora! 🧠 Me chama no direct que eu te ajudo com as Agent Skills.",
+      "{u} Show! 🧠 Me conta no direct o seu caso que eu te mostro por onde começar."
+    ],
+    "direct": "Oi! Aqui é da NEX.IA 👋 Obrigado por comentar no post sobre as Agent Skills! 🧠\n\nMe conta aqui:\n• Que tarefa da sua empresa você gostaria de ensinar à IA?\n• Hoje essa tarefa é feita por quem e quanto tempo leva?\n\nCom isso eu te mostro por onde começar."
+  },
+  "carrossel-34": {
+    "palavras": [
+      "PEDIDO"
+    ],
+    "respostas": [
+      "{u} Bora! 🎯 Me chama no direct que eu te ajudo com os erros ao pedir para a IA.",
+      "{u} Show! 🎯 Me conta no direct o seu caso que eu te mostro por onde começar."
+    ],
+    "direct": "Oi! Aqui é da NEX.IA 👋 Obrigado por comentar no post sobre os erros ao pedir para a IA! 🎯\n\nMe conta aqui:\n• O que você costuma pedir para a IA?\n• O que não ficou bom na resposta?\n\nCom isso eu te mostro por onde começar."
+  },
+  "carrossel-35": {
+    "palavras": [
+      "CONTRATO"
+    ],
+    "respostas": [
+      "{u} Bora! 📄 Me chama no direct que eu te ajudo com ler contratos e PDFs com IA.",
+      "{u} Show! 📄 Me conta no direct o seu caso que eu te mostro por onde começar."
+    ],
+    "direct": "Oi! Aqui é da NEX.IA 👋 Obrigado por comentar no post sobre ler contratos e PDFs com IA! 📄\n\nMe conta aqui:\n• Que tipo de documento você mais precisa ler?\n• Quantas páginas costuma ter?\n\nCom isso eu te mostro por onde começar."
+  },
+  "carrossel-36": {
+    "palavras": [
+      "AGENTE"
+    ],
+    "respostas": [
+      "{u} Bora! 🤖 Me chama no direct que eu te ajudo com o agente do Gemini.",
+      "{u} Show! 🤖 Me conta no direct o seu caso que eu te mostro por onde começar."
+    ],
+    "direct": "Oi! Aqui é da NEX.IA 👋 Obrigado por comentar no post sobre o agente do Gemini! 🤖\n\nMe conta aqui:\n• Qual tarefa você deixaria um agente cuidar primeiro?\n• Quais sistemas ou planilhas essa tarefa usa?\n\nCom isso eu te mostro por onde começar."
+  },
+  "carrossel-37": {
+    "palavras": [
+      "WHATSAPP"
+    ],
+    "respostas": [
+      "{u} Bora! 💬 Me chama no direct que eu te ajudo com o roteiro de respostas do WhatsApp.",
+      "{u} Show! 💬 Me conta no direct o seu caso que eu te mostro por onde começar."
+    ],
+    "direct": "Oi! Aqui é da NEX.IA 👋 Obrigado por comentar no post sobre o roteiro de respostas do WhatsApp! 💬\n\nMe conta aqui:\n• Quais são as perguntas que mais se repetem no seu WhatsApp?\n• Quantas mensagens você responde por dia, mais ou menos?\n\nCom isso eu te mostro por onde começar."
+  },
+  "carrossel-38": {
+    "palavras": [
+      "SALAO"
+    ],
+    "respostas": [
+      "{u} Bora! ✂️ Me chama no direct que eu te ajudo com IA para salão de beleza.",
+      "{u} Show! ✂️ Me conta no direct o seu caso que eu te mostro por onde começar."
+    ],
+    "direct": "Oi! Aqui é da NEX.IA 👋 Obrigado por comentar no post sobre IA para salão de beleza! ✂️\n\nMe conta aqui:\n• Quantas clientes você atende por semana?\n• Qual a maior dor hoje: faltas, retorno ou divulgação?\n\nCom isso eu te mostro por onde começar."
+  },
+  "carrossel-39": {
+    "palavras": [
+      "OFICINA"
+    ],
+    "respostas": [
+      "{u} Bora! 🔧 Me chama no direct que eu te ajudo com IA para oficina mecânica.",
+      "{u} Show! 🔧 Me conta no direct o seu caso que eu te mostro por onde começar."
+    ],
+    "direct": "Oi! Aqui é da NEX.IA 👋 Obrigado por comentar no post sobre IA para oficina mecânica! 🔧\n\nMe conta aqui:\n• Como você envia os orçamentos hoje?\n• Qual a maior dor: orçamento, retorno ou pós-venda?\n\nCom isso eu te mostro por onde começar."
+  },
+  "carrossel-40": {
+    "palavras": [
+      "ESCOLA"
+    ],
+    "respostas": [
+      "{u} Bora! 🎓 Me chama no direct que eu te ajudo com IA para escola e curso.",
+      "{u} Show! 🎓 Me conta no direct o seu caso que eu te mostro por onde começar."
+    ],
+    "direct": "Oi! Aqui é da NEX.IA 👋 Obrigado por comentar no post sobre IA para escola e curso! 🎓\n\nMe conta aqui:\n• Você é escola, curso ou professor autônomo?\n• Qual tarefa toma mais tempo: planos, comunicados ou matrículas?\n\nCom isso eu te mostro por onde começar."
+  },
+  "carrossel-41": {
+    "palavras": [
+      "ADVOCACIA"
+    ],
+    "respostas": [
+      "{u} Bora! ⚖️ Me chama no direct que eu te ajudo com IA para advocacia.",
+      "{u} Show! ⚖️ Me conta no direct o seu caso que eu te mostro por onde começar."
+    ],
+    "direct": "Oi! Aqui é da NEX.IA 👋 Obrigado por comentar no post sobre IA para advocacia! ⚖️\n\nMe conta aqui:\n• Em que área você atua?\n• Qual tarefa de apoio toma mais tempo hoje?\n\nCom isso eu te mostro por onde começar."
+  },
+  "carrossel-42": {
+    "palavras": [
+      "FITNESS"
+    ],
+    "respostas": [
+      "{u} Bora! 💪 Me chama no direct que eu te ajudo com IA para academia e estúdio.",
+      "{u} Show! 💪 Me conta no direct o seu caso que eu te mostro por onde começar."
+    ],
+    "direct": "Oi! Aqui é da NEX.IA 👋 Obrigado por comentar no post sobre IA para academia e estúdio! 💪\n\nMe conta aqui:\n• Quantos alunos ativos você tem, mais ou menos?\n• Qual a maior dor: abandono, boas-vindas ou conteúdo?\n\nCom isso eu te mostro por onde começar."
+  },
+  "carrossel-43": {
+    "palavras": [
+      "ATA"
+    ],
+    "respostas": [
+      "{u} Bora! 📝 Me chama no direct que eu te ajudo com ata de reunião com IA.",
+      "{u} Show! 📝 Me conta no direct o seu caso que eu te mostro por onde começar."
+    ],
+    "direct": "Oi! Aqui é da NEX.IA 👋 Obrigado por comentar no post sobre ata de reunião com IA! 📝\n\nMe conta aqui:\n• Quantas reuniões você faz por semana?\n• Como você registra as decisões hoje?\n\nCom isso eu te mostro por onde começar."
+  },
+  "carrossel-44": {
+    "palavras": [
+      "EMAIL"
+    ],
+    "respostas": [
+      "{u} Bora! 📧 Me chama no direct que eu te ajudo com caixa de entrada com IA.",
+      "{u} Show! 📧 Me conta no direct o seu caso que eu te mostro por onde começar."
+    ],
+    "direct": "Oi! Aqui é da NEX.IA 👋 Obrigado por comentar no post sobre caixa de entrada com IA! 📧\n\nMe conta aqui:\n• Quantos e-mails você recebe por dia, mais ou menos?\n• O que toma mais tempo: triagem ou respostas?\n\nCom isso eu te mostro por onde começar."
+  },
+  "carrossel-45": {
+    "palavras": [
+      "PLANILHA"
+    ],
+    "respostas": [
+      "{u} Bora! 📊 Me chama no direct que eu te ajudo com planilhas com IA.",
+      "{u} Show! 📊 Me conta no direct o seu caso que eu te mostro por onde começar."
+    ],
+    "direct": "Oi! Aqui é da NEX.IA 👋 Obrigado por comentar no post sobre planilhas com IA! 📊\n\nMe conta aqui:\n• Qual planilha você mais usa hoje?\n• O que você queria que ela fizesse sozinha?\n\nCom isso eu te mostro por onde começar."
+  },
+  "carrossel-46": {
+    "palavras": [
+      "PRECO"
+    ],
+    "respostas": [
+      "{u} Bora! 💰 Me chama no direct que eu te ajudo com a conta do preço.",
+      "{u} Show! 💰 Me conta no direct o seu caso que eu te mostro por onde começar."
+    ],
+    "direct": "Oi! Aqui é da NEX.IA 👋 Obrigado por comentar no post sobre a conta do preço! 💰\n\nMe conta aqui:\n• Qual serviço ou produto você quer precificar?\n• Você já sabe seus custos fixos mensais?\n\nCom isso eu te mostro por onde começar."
+  },
+  "carrossel-47": {
+    "palavras": [
+      "CONCORRENTE"
+    ],
+    "respostas": [
+      "{u} Bora! 🔍 Me chama no direct que eu te ajudo com pesquisa de concorrentes.",
+      "{u} Show! 🔍 Me conta no direct o seu caso que eu te mostro por onde começar."
+    ],
+    "direct": "Oi! Aqui é da NEX.IA 👋 Obrigado por comentar no post sobre pesquisa de concorrentes! 🔍\n\nMe conta aqui:\n• Qual o seu ramo e a sua cidade?\n• Quais concorrentes você já acompanha?\n\nCom isso eu te mostro por onde começar."
+  },
+  "carrossel-48": {
+    "palavras": [
+      "NOVATO"
+    ],
+    "respostas": [
+      "{u} Bora! 📘 Me chama no direct que eu te ajudo com manual para funcionário novo.",
+      "{u} Show! 📘 Me conta no direct o seu caso que eu te mostro por onde começar."
+    ],
+    "direct": "Oi! Aqui é da NEX.IA 👋 Obrigado por comentar no post sobre manual para funcionário novo! 📘\n\nMe conta aqui:\n• Que função o novato vai ocupar?\n• O que você mais repete na integração?\n\nCom isso eu te mostro por onde começar."
+  },
+  "carrossel-49": {
+    "palavras": [
+      "COBRANCA"
+    ],
+    "respostas": [
+      "{u} Bora! 🤝 Me chama no direct que eu te ajudo com cobrança educada.",
+      "{u} Show! 🤝 Me conta no direct o seu caso que eu te mostro por onde começar."
+    ],
+    "direct": "Oi! Aqui é da NEX.IA 👋 Obrigado por comentar no post sobre cobrança educada! 🤝\n\nMe conta aqui:\n• Como você cobra hoje (WhatsApp, e-mail, ligação)?\n• Quantos clientes costumam atrasar por mês?\n\nCom isso eu te mostro por onde começar."
+  },
+  "carrossel-50": {
+    "palavras": [
+      "CALENDARIO"
+    ],
+    "respostas": [
+      "{u} Bora! 📅 Me chama no direct que eu te ajudo com calendário de conteúdo.",
+      "{u} Show! 📅 Me conta no direct o seu caso que eu te mostro por onde começar."
+    ],
+    "direct": "Oi! Aqui é da NEX.IA 👋 Obrigado por comentar no post sobre calendário de conteúdo! 📅\n\nMe conta aqui:\n• Qual o seu ramo?\n• Quantos posts por semana você quer?\n\nCom isso eu te mostro por onde começar."
+  },
+  "carrossel-51": {
+    "palavras": [
+      "REPETIDA"
+    ],
+    "respostas": [
+      "{u} Bora! 🔁 Me chama no direct que eu te ajudo com automatizar tarefa repetitiva.",
+      "{u} Show! 🔁 Me conta no direct o seu caso que eu te mostro por onde começar."
+    ],
+    "direct": "Oi! Aqui é da NEX.IA 👋 Obrigado por comentar no post sobre automatizar tarefa repetitiva! 🔁\n\nMe conta aqui:\n• Qual tarefa você repete toda semana?\n• Quanto tempo ela leva?\n\nCom isso eu te mostro por onde começar."
+  },
+  "carrossel-52": {
+    "palavras": [
+      "PRIVACIDADE"
+    ],
+    "respostas": [
+      "{u} Bora! 🔒 Me chama no direct que eu te ajudo com o que não colar na IA.",
+      "{u} Show! 🔒 Me conta no direct o seu caso que eu te mostro por onde começar."
+    ],
+    "direct": "Oi! Aqui é da NEX.IA 👋 Obrigado por comentar no post sobre o que não colar na IA! 🔒\n\nMe conta aqui:\n• Sua equipe já usa IA no dia a dia?\n• Você lida com dados de clientes?\n\nCom isso eu te mostro por onde começar."
+  },
+  "carrossel-53": {
+    "palavras": [
+      "BLACK",
+      "BLACKFRIDAY"
+    ],
+    "respostas": [
+      "{u} Bora! 🛍️ Me chama no direct que eu te ajudo com Black Friday com IA.",
+      "{u} Show! 🛍️ Me conta no direct o seu caso que eu te mostro por onde começar."
+    ],
+    "direct": "Oi! Aqui é da NEX.IA 👋 Obrigado por comentar no post sobre Black Friday com IA! 🛍️\n\nMe conta aqui:\n• Qual o seu ramo?\n• Você já tem a oferta definida ou quer ajuda para montar?\n\nCom isso eu te mostro por onde começar."
+  },
+  "carrossel-54": {
+    "palavras": [
+      "KIT"
+    ],
+    "respostas": [
+      "{u} Bora! 🎁 Me chama no direct que eu te mando o kit com os 10 pedidos.",
+      "{u} Show! 🎁 Já te mando o kit no direct."
+    ],
+    "direct": "Oi! Aqui é da NEX.IA 👋 Aqui está o seu kit grátis: 10 pedidos prontos para o Claude 🎁\n\n👉 https://academianexia.ia.br/kit\n\nÉ só tocar em \"Copiar pedido\", trocar o que está em destaque pelo seu caso e colar no Claude. Se quiser ajuda para adaptar ao seu negócio, me conta o seu ramo aqui. ✍️"
+  },
+  "carrossel-55": {
+    "palavras": [
+      "KIT"
+    ],
+    "respostas": [
+      "{u} Bora! 🎁 Me chama no direct que eu te mando o kit com os 10 pedidos.",
+      "{u} Show! 🎁 Já te mando o kit no direct."
+    ],
+    "direct": "Oi! Aqui é da NEX.IA 👋 Aqui está o seu kit grátis: 10 pedidos prontos para o Claude 🎁\n\n👉 https://academianexia.ia.br/kit\n\nÉ só tocar em \"Copiar pedido\", trocar o que está em destaque pelo seu caso e colar no Claude. Se quiser ajuda para adaptar ao seu negócio, me conta o seu ramo aqui. ✍️"
+  },
+  "carrossel-57": {
+    "palavras": [
+      "KIT"
+    ],
+    "respostas": [
+      "{u} Bora! 🎁 Me chama no direct que eu te mando o kit com os 10 pedidos.",
+      "{u} Show! 🎁 Já te mando o kit no direct."
+    ],
+    "direct": "Oi! Aqui é da NEX.IA 👋 Aqui está o seu kit grátis: 10 pedidos prontos para o Claude 🎁\n\n👉 https://academianexia.ia.br/kit\n\nÉ só tocar em \"Copiar pedido\", trocar o que está em destaque pelo seu caso e colar no Claude. Se quiser ajuda para adaptar ao seu negócio, me conta o seu ramo aqui. ✍️"
+  },
+  "carrossel-58": {
+    "palavras": [
+      "KIT"
+    ],
+    "respostas": [
+      "{u} Bora! 🎁 Me chama no direct que eu te mando o kit com os 10 pedidos.",
+      "{u} Show! 🎁 Já te mando o kit no direct."
+    ],
+    "direct": "Oi! Aqui é da NEX.IA 👋 Aqui está o seu kit grátis: 10 pedidos prontos para o Claude 🎁\n\n👉 https://academianexia.ia.br/kit\n\nÉ só tocar em \"Copiar pedido\", trocar o que está em destaque pelo seu caso e colar no Claude. Se quiser ajuda para adaptar ao seu negócio, me conta o seu ramo aqui. ✍️"
+  },
+  "carrossel-59": {
+    "palavras": [
+      "KIT"
+    ],
+    "respostas": [
+      "{u} Bora! 🎁 Me chama no direct que eu te mando o kit com os 10 pedidos.",
+      "{u} Show! 🎁 Já te mando o kit no direct."
+    ],
+    "direct": "Oi! Aqui é da NEX.IA 👋 Aqui está o seu kit grátis: 10 pedidos prontos para o Claude 🎁\n\n👉 https://academianexia.ia.br/kit\n\nÉ só tocar em \"Copiar pedido\", trocar o que está em destaque pelo seu caso e colar no Claude. Se quiser ajuda para adaptar ao seu negócio, me conta o seu ramo aqui. ✍️"
+  },
+  "carrossel-60": {
+    "palavras": [
+      "KIT"
+    ],
+    "respostas": [
+      "{u} Bora! 🎁 Me chama no direct que eu te mando o kit com os 10 pedidos.",
+      "{u} Show! 🎁 Já te mando o kit no direct."
+    ],
+    "direct": "Oi! Aqui é da NEX.IA 👋 Aqui está o seu kit grátis: 10 pedidos prontos para o Claude 🎁\n\n👉 https://academianexia.ia.br/kit\n\nÉ só tocar em \"Copiar pedido\", trocar o que está em destaque pelo seu caso e colar no Claude. Se quiser ajuda para adaptar ao seu negócio, me conta o seu ramo aqui. ✍️"
+  },
+  "carrossel-61": {
+    "palavras": [
+      "KIT"
+    ],
+    "respostas": [
+      "{u} Bora! 🎁 Me chama no direct que eu te mando o kit com os 10 pedidos.",
+      "{u} Show! 🎁 Já te mando o kit no direct."
+    ],
+    "direct": "Oi! Aqui é da NEX.IA 👋 Aqui está o seu kit grátis: 10 pedidos prontos para o Claude 🎁\n\n👉 https://academianexia.ia.br/kit\n\nÉ só tocar em \"Copiar pedido\", trocar o que está em destaque pelo seu caso e colar no Claude. Se quiser ajuda para adaptar ao seu negócio, me conta o seu ramo aqui. ✍️"
+  },
+  "carrossel-62": {
+    "palavras": [
+      "KIT"
+    ],
+    "respostas": [
+      "{u} Bora! 🎁 Me chama no direct que eu te mando o kit com os 10 pedidos.",
+      "{u} Show! 🎁 Já te mando o kit no direct."
+    ],
+    "direct": "Oi! Aqui é da NEX.IA 👋 Aqui está o seu kit grátis: 10 pedidos prontos para o Claude 🎁\n\n👉 https://academianexia.ia.br/kit\n\nÉ só tocar em \"Copiar pedido\", trocar o que está em destaque pelo seu caso e colar no Claude. Se quiser ajuda para adaptar ao seu negócio, me conta o seu ramo aqui. ✍️"
+  },
+  "carrossel-63": {
+    "palavras": [
+      "KIT"
+    ],
+    "respostas": [
+      "{u} Bora! 🎁 Me chama no direct que eu te mando o kit com os 10 pedidos.",
+      "{u} Show! 🎁 Já te mando o kit no direct."
+    ],
+    "direct": "Oi! Aqui é da NEX.IA 👋 Aqui está o seu kit grátis: 10 pedidos prontos para o Claude 🎁\n\n👉 https://academianexia.ia.br/kit\n\nÉ só tocar em \"Copiar pedido\", trocar o que está em destaque pelo seu caso e colar no Claude. Se quiser ajuda para adaptar ao seu negócio, me conta o seu ramo aqui. ✍️"
+  },
+  "carrossel-64": {
+    "palavras": [
+      "KIT"
+    ],
+    "respostas": [
+      "{u} Bora! 🎁 Me chama no direct que eu te mando o kit com os 10 pedidos.",
+      "{u} Show! 🎁 Já te mando o kit no direct."
+    ],
+    "direct": "Oi! Aqui é da NEX.IA 👋 Aqui está o seu kit grátis: 10 pedidos prontos para o Claude 🎁\n\n👉 https://academianexia.ia.br/kit\n\nÉ só tocar em \"Copiar pedido\", trocar o que está em destaque pelo seu caso e colar no Claude. Se quiser ajuda para adaptar ao seu negócio, me conta o seu ramo aqui. ✍️"
+  },
+  "carrossel-65": {
+    "palavras": [
+      "KIT"
+    ],
+    "respostas": [
+      "{u} Bora! 🎁 Me chama no direct que eu te mando o kit com os 10 pedidos.",
+      "{u} Show! 🎁 Já te mando o kit no direct."
+    ],
+    "direct": "Oi! Aqui é da NEX.IA 👋 Aqui está o seu kit grátis: 10 pedidos prontos para o Claude 🎁\n\n👉 https://academianexia.ia.br/kit\n\nÉ só tocar em \"Copiar pedido\", trocar o que está em destaque pelo seu caso e colar no Claude. Se quiser ajuda para adaptar ao seu negócio, me conta o seu ramo aqui. ✍️"
+  },
+  "carrossel-66": {
+    "palavras": [
+      "KIT"
+    ],
+    "respostas": [
+      "{u} Bora! 🎁 Me chama no direct que eu te mando o kit com os 10 pedidos.",
+      "{u} Show! 🎁 Já te mando o kit no direct."
+    ],
+    "direct": "Oi! Aqui é da NEX.IA 👋 Aqui está o seu kit grátis: 10 pedidos prontos para o Claude 🎁\n\n👉 https://academianexia.ia.br/kit\n\nÉ só tocar em \"Copiar pedido\", trocar o que está em destaque pelo seu caso e colar no Claude. Se quiser ajuda para adaptar ao seu negócio, me conta o seu ramo aqui. ✍️"
+  },
+  "carrossel-56": {
+    "palavras": [
+      "AULA"
+    ],
+    "respostas": [
+      "{u} Bora! ✨ Me chama no direct que eu te mando a aula grátis.",
+      "{u} Show! ✨ Já te mando a aula no direct."
+    ],
+    "direct": "Oi! Aqui é da NEX.IA 👋 Aqui está a sua aula grátis: \"Seu carrossel postado sozinho\" ✨\n\n👉 https://academianexia.ia.br/aula\n\nSão 15 minutos: você cria um carrossel com o Claude e deixa agendado para sair sozinho no Instagram e no Facebook. Se travar em algum passo, me conta aqui. ✍️"
+  },
+  "carrossel-67": {
+    "palavras": [
+      "REGRAS"
+    ],
+    "respostas": [
+      "{u} Boa! ✨ Já te mando o resumo no direct.",
+      "{u} Show! ✨ Te chamei no direct com o resumo."
+    ],
+    "direct": "Oi! Aqui é da NEX.IA 👋 Resumo das regras novas de uso do Claude (valem desde 12/11/2026):\n\n🤖 Chatbot aberto ao público deve avisar que é IA\n⚖️ Jurídico, saúde, finanças, crédito, emprego e moradia: revisão humana qualificada e aviso de uso de IA\n🛠️ Quem cria agentes responde pelas ações deles\n\nTexto completo: anthropic.com/legal/aup (não substitui orientação jurídica). Como você usa IA no atendimento hoje? Me conta aqui. ✍️"
+  },
+  "carrossel-68": {
+    "palavras": [
+      "REUNIÃO",
+      "REUNIAO"
+    ],
+    "respostas": [
+      "{u} Boa! ✨ Já te mando o resumo no direct.",
+      "{u} Show! ✨ Te chamei no direct com o resumo."
+    ],
+    "direct": "Oi! Aqui é da NEX.IA 👋 Resumo do Claude Meetings (beta, lançado em 12/11/2026):\n\n🎥 O Claude entra no Google Meet como participante visível, faz anotações e responde perguntas\n💳 Beta nos planos Team e Enterprise. Itens criados na chamada são grátis até 10/02/2027\n🔒 O áudio não é salvo. Antes de usar, confirme que todos aceitam ser transcritos\n\nFonte: claude.com/resources/articles/claude-meetings. Como você registra as reuniões da sua empresa hoje? Me conta aqui. ✍️"
+  },
+  "carrossel-69": {
+    "palavras": [
+      "FABLE"
+    ],
+    "respostas": [
+      "{u} Boa! ✨ Já te mando o resumo no direct.",
+      "{u} Show! ✨ Te chamei no direct com o resumo."
+    ],
+    "direct": "Oi! Aqui é da NEX.IA 👋 Resumo do Claude Fable 5.2 (lançado em 9/11/2026):\n\n🚀 Melhora em programação, raciocínio e visão, segundo a Anthropic\n⚡ Respostas até 30% mais rápidas que o Fable 5.1\n🌐 Disponível para todos os usuários, também na AWS, no Google Cloud e no Microsoft Azure\n💲 API: US$ 8 por milhão de tokens de entrada e US$ 40 por milhão de saída\n\nFonte: anthropic.com/claude-fable-and-mythos-5-2. Como você usa o Claude no seu negócio? Me conta aqui. ✍️"
+  },
+  "carrossel-70": {
+    "palavras": [
+      "GMAIL"
+    ],
+    "respostas": [
+      "{u} Boa! ✨ Já te mando o resumo no direct.",
+      "{u} Show! ✨ Te chamei no direct com o resumo."
+    ],
+    "direct": "Oi! Aqui é da NEX.IA 👋 Resumo do Gemini no Gmail para todo o Workspace (anunciado em 10/11/2026):\n\n📨 AI Overview: resumo no topo de e-mails longos\n✍️ Help me write: cria rascunhos ou melhora textos (versão não personalizada)\n⏳ Liberação gradual, pode levar até 15 dias\n🔧 Vem ligado por padrão; usuário e administrador podem desativar\n\nFonte: workspaceupdates.googleblog.com. Você usa o Gmail no trabalho? Me conta aqui. ✍️"
+  },
+  "carrossel-74": {
+    "palavras": [
+      "COMPARAR"
+    ],
+    "respostas": [
+      "{u} Boa! ✨ Já te mando o resumo no direct.",
+      "{u} Show! ✨ Te chamei no direct com o resumo."
+    ],
+    "direct": "Oi! Aqui é da NEX.IA 👋 Resumo da novidade do Google Docs (anunciada em 16/11/2026):\n\n📄 A ferramenta Comparar documentos agora aceita arquivos Word (.docx) sem converter\n🗂️ Segundo o Google, evita arquivos duplicados no Drive\n👉 Como usar: Ferramentas > Comparar documentos\n✅ Disponível para clientes do Workspace, Workspace Individual e contas pessoais\n\nFonte: workspaceupdates.googleblog.com. Como você revisa seus documentos hoje? Me conta aqui. ✍️"
+  },
+  "carrossel-77": {
+    "palavras": [
+      "COPILOT"
+    ],
+    "respostas": [
+      "{u} Boa! ✨ Já te mando o resumo no direct.",
+      "{u} Show! ✨ Te chamei no direct com o resumo."
+    ],
+    "direct": "Oi! Aqui é da NEX.IA 👋 Resumo da novidade da Microsoft (anunciada no Ignite em 17/11/2026):\n\n📝 Word, Excel e PowerPoint agora dentro do app Copilot (Office in Copilot)\n🏠 Home do Copilot: um campo único para começar as tarefas\n💳 Segundo a Microsoft, o Office in Copilot já está incluído na licença de assinatura do Copilot\n🧪 Autopilot e Workspaces seguem só para clientes Frontier; Copilot Code chega nas próximas semanas\n\nFonte: microsoft.com/copilot (blog do Copilot). Quais apps do Office você mais usa? Me conta aqui. ✍️"
+  },
+  "carrossel-78": {
+    "palavras": [
+      "SITE"
+    ],
+    "respostas": [
+      "{u} Boa! ✨ Já te mando o resumo no direct.",
+      "{u} Show! ✨ Te chamei no direct com o resumo."
+    ],
+    "direct": "Oi! Aqui é da NEX.IA 👋 Resumo da novidade do Google (publicada em 18/11/2026):\n\n💬 No Gemini Notebook, digite \"make me a site\" no chat e descreva o que quer\n📊 O Google cita dashboards (como vendas do trimestre) e painéis de tarefas e prazos\n🔗 Dá para abrir em nova aba e compartilhar\n✅ Workspace, Workspace Individual e contas pessoais, 18+ na web; celular em breve\n⏳ Liberação gradual desde 16/11, até 15 dias para aparecer\n\nFonte: workspaceupdates.googleblog.com (Google Workspace Updates). Que painel você gostaria de ter no seu negócio? Me conta aqui. ✍️"
+  },
+  "carrossel-79": {
+    "palavras": [
+      "KIT"
+    ],
+    "respostas": [
+      "{u} Bora! 🎁 Me chama no direct que eu te mando o kit com os 10 pedidos.",
+      "{u} Show! 🎁 Já te mando o kit no direct."
+    ],
+    "direct": "Oi! Aqui é da NEX.IA 👋 Aqui está o seu kit grátis: 10 pedidos prontos para o Claude 🎁\n\n👉 https://academianexia.ia.br/kit\n\nÉ só tocar em \"Copiar pedido\", trocar o que está em destaque pelo seu caso e colar no Claude. Se quiser ajuda para adaptar ao seu negócio, me conta o seu ramo aqui. ✍️"
+  },
+  "carrossel-80": {
+    "palavras": [
+      "KIT"
+    ],
+    "respostas": [
+      "{u} Bora! 🎁 Me chama no direct que eu te mando o kit com os 10 pedidos.",
+      "{u} Show! 🎁 Já te mando o kit no direct."
+    ],
+    "direct": "Oi! Aqui é da NEX.IA 👋 Aqui está o seu kit grátis: 10 pedidos prontos para o Claude 🎁\n\n👉 https://academianexia.ia.br/kit\n\nÉ só tocar em \"Copiar pedido\", trocar o que está em destaque pelo seu caso e colar no Claude. Se quiser ajuda para adaptar ao seu negócio, me conta o seu ramo aqui. ✍️"
+  },
+  "carrossel-81": {
+    "palavras": [
+      "KIT"
+    ],
+    "respostas": [
+      "{u} Bora! 🎁 Me chama no direct que eu te mando o kit com os 10 pedidos.",
+      "{u} Show! 🎁 Já te mando o kit no direct."
+    ],
+    "direct": "Oi! Aqui é da NEX.IA 👋 Aqui está o seu kit grátis: 10 pedidos prontos para o Claude 🎁\n\n👉 https://academianexia.ia.br/kit\n\nÉ só tocar em \"Copiar pedido\", trocar o que está em destaque pelo seu caso e colar no Claude. Se quiser ajuda para adaptar ao seu negócio, me conta o seu ramo aqui. ✍️"
+  },
+  "carrossel-82": {
+    "palavras": [
+      "KIT"
+    ],
+    "respostas": [
+      "{u} Bora! 🎁 Me chama no direct que eu te mando o kit com os 10 pedidos.",
+      "{u} Show! 🎁 Já te mando o kit no direct."
+    ],
+    "direct": "Oi! Aqui é da NEX.IA 👋 Aqui está o seu kit grátis: 10 pedidos prontos para o Claude 🎁\n\n👉 https://academianexia.ia.br/kit\n\nÉ só tocar em \"Copiar pedido\", trocar o que está em destaque pelo seu caso e colar no Claude. Se quiser ajuda para adaptar ao seu negócio, me conta o seu ramo aqui. ✍️"
+  },
+  "carrossel-83": {
+    "palavras": [
+      "KIT"
+    ],
+    "respostas": [
+      "{u} Bora! 🎁 Me chama no direct que eu te mando o kit com os 10 pedidos.",
+      "{u} Show! 🎁 Já te mando o kit no direct."
+    ],
+    "direct": "Oi! Aqui é da NEX.IA 👋 Aqui está o seu kit grátis: 10 pedidos prontos para o Claude 🎁\n\n👉 https://academianexia.ia.br/kit\n\nÉ só tocar em \"Copiar pedido\", trocar o que está em destaque pelo seu caso e colar no Claude. Se quiser ajuda para adaptar ao seu negócio, me conta o seu ramo aqui. ✍️"
+  },
+  "carrossel-84": {
+    "palavras": [
+      "KIT"
+    ],
+    "respostas": [
+      "{u} Bora! 🎁 Me chama no direct que eu te mando o kit com os 10 pedidos.",
+      "{u} Show! 🎁 Já te mando o kit no direct."
+    ],
+    "direct": "Oi! Aqui é da NEX.IA 👋 Aqui está o seu kit grátis: 10 pedidos prontos para o Claude 🎁\n\n👉 https://academianexia.ia.br/kit\n\nÉ só tocar em \"Copiar pedido\", trocar o que está em destaque pelo seu caso e colar no Claude. Se quiser ajuda para adaptar ao seu negócio, me conta o seu ramo aqui. ✍️"
+  },
+  "carrossel-85": {
+    "palavras": [
+      "KIT"
+    ],
+    "respostas": [
+      "{u} Bora! 🎁 Me chama no direct que eu te mando o kit com os 10 pedidos.",
+      "{u} Show! 🎁 Já te mando o kit no direct."
+    ],
+    "direct": "Oi! Aqui é da NEX.IA 👋 Aqui está o seu kit grátis: 10 pedidos prontos para o Claude 🎁\n\n👉 https://academianexia.ia.br/kit\n\nÉ só tocar em \"Copiar pedido\", trocar o que está em destaque pelo seu caso e colar no Claude. Se quiser ajuda para adaptar ao seu negócio, me conta o seu ramo aqui. ✍️"
+  },
+  "carrossel-86": {
+    "palavras": [
+      "KIT"
+    ],
+    "respostas": [
+      "{u} Bora! 🎁 Me chama no direct que eu te mando o kit com os 10 pedidos.",
+      "{u} Show! 🎁 Já te mando o kit no direct."
+    ],
+    "direct": "Oi! Aqui é da NEX.IA 👋 Aqui está o seu kit grátis: 10 pedidos prontos para o Claude 🎁\n\n👉 https://academianexia.ia.br/kit\n\nÉ só tocar em \"Copiar pedido\", trocar o que está em destaque pelo seu caso e colar no Claude. Se quiser ajuda para adaptar ao seu negócio, me conta o seu ramo aqui. ✍️"
+  },
+  "carrossel-87": {
+    "palavras": [
+      "KIT"
+    ],
+    "respostas": [
+      "{u} Bora! 🎁 Me chama no direct que eu te mando o kit com os 10 pedidos.",
+      "{u} Show! 🎁 Já te mando o kit no direct."
+    ],
+    "direct": "Oi! Aqui é da NEX.IA 👋 Aqui está o seu kit grátis: 10 pedidos prontos para o Claude 🎁\n\n👉 https://academianexia.ia.br/kit\n\nÉ só tocar em \"Copiar pedido\", trocar o que está em destaque pelo seu caso e colar no Claude. Se quiser ajuda para adaptar ao seu negócio, me conta o seu ramo aqui. ✍️"
+  },
+  "carrossel-88": {
+    "palavras": [
+      "KIT"
+    ],
+    "respostas": [
+      "{u} Bora! 🎁 Me chama no direct que eu te mando o kit com os 10 pedidos.",
+      "{u} Show! 🎁 Já te mando o kit no direct."
+    ],
+    "direct": "Oi! Aqui é da NEX.IA 👋 Aqui está o seu kit grátis: 10 pedidos prontos para o Claude 🎁\n\n👉 https://academianexia.ia.br/kit\n\nÉ só tocar em \"Copiar pedido\", trocar o que está em destaque pelo seu caso e colar no Claude. Se quiser ajuda para adaptar ao seu negócio, me conta o seu ramo aqui. ✍️"
+  },
+  "carrossel-90": {
+    "palavras": [
+      "NEON"
+    ],
+    "respostas": [
+      "{u} Bora! 💬 Já te mando o resumo no direct.",
+      "{u} Show! 💬 Te mandei o resumo no direct."
+    ],
+    "direct": "Oi! Aqui é da NEX.IA 👋 Resumo da notícia: em 18/11/2026 o Google lançou o Gemini 4 Neon, modelo que fica entre o Carbon (projetos difíceis) e o Hydrogen (execução rápida). No app do Gemini ele aparece para assinantes Pro e Ultra; na API custa US$ 3 por milhão de tokens de entrada e US$ 15 por milhão de saída, com contexto de 1 milhão. Segundo o Google, o custo por tarefa é 32% menor que o do Carbon. Os rankings citados são do próprio Google.\n\nFonte: blog.google, \"Introducing Gemini 4 Neon\" (18/11/2026).\n\nMe conta qual IA você usa hoje no seu negócio. ✍️"
+  },
+  "carrossel-91": {
+    "palavras": [
+      "MAC"
+    ],
+    "respostas": [
+      "{u} Bora! 💬 Já te mando o resumo no direct.",
+      "{u} Show! 💬 Te mandei o resumo no direct."
+    ],
+    "direct": "Oi! Aqui é da NEX.IA 👋 Resumo da notícia: em 19/11/2026 o Google liberou o computer use no app do Gemini para Mac. O Gemini navega por apps e sites em segundo plano, numa janela isolada com prévia ao vivo; você escolhe os apps, pode pausar e aprova as ações importantes. Por enquanto só em inglês, nos EUA, nos planos Google AI Plus, Pro e Ultra, com Mac Apple Silicon e macOS 15.0 ou mais novo. O Google não informou data para outros países.\n\nFonte: blog.google, \"Let Gemini tackle repetitive chores on your Mac\" (19/11/2026).\n\nMe conta qual tarefa repetitiva você passaria para a IA. ✍️"
+  },
+  "carrossel-92": {
+    "palavras": [
+      "COMPUTADOR"
+    ],
+    "respostas": [
+      "{u} Bora! 💬 Já te mando o resumo no direct.",
+      "{u} Show! 💬 Te mandei o resumo no direct."
+    ],
+    "direct": "Oi! Aqui é da NEX.IA 👋 Resumo da notícia: em 20/11/2026 a Anthropic liberou o computer use em beta nos planos Team e Enterprise do Claude. O Claude vê a tela e trabalha nos apps de desktop que o usuário permitir. Vem desativado por padrão: só um Owner ou Primary Owner ativa, e a liberação é gradual. Funciona no Claude Desktop (macOS 14+ ou Windows) e, com o Computer access ligado, também na web e no celular. O admin pode criar listas de apps permitidos ou bloqueados. Atenção: segundo a Anthropic, não há sandbox entre o Claude e os apps, e as capturas de tela ficam salvas com a conversa.\n\nFonte: support.claude.com, notas de versão e \"Set up computer use for Team and Enterprise plans\" (20/11/2026).\n\nMe conta qual tarefa repetitiva você passaria para a IA. ✍️"
+  },
+  "carrossel-93": {
+    "palavras": [
+      "FECHAMENTO"
+    ],
+    "respostas": [
+      "{u} Bora! 💬 Já te mando o resumo no direct.",
+      "{u} Show! 💬 Te mandei o resumo no direct."
+    ],
+    "direct": "Oi! Aqui é da NEX.IA 👋 Resumo da notícia: em 18/11/2026 a OpenAI lançou o plugin Accounting no ChatGPT. Ele ajuda a conciliar transações, preparar entradas de notas, montar relatórios de fim de mês e reunir comprovantes para auditoria, tudo como rascunho para revisão. Funciona no app de desktop do ChatGPT (macOS ou Windows) com o computer use configurado. No plano Business os membros instalam sem aprovação do admin; no Enterprise o admin aprova antes. A OpenAI orienta conferir cálculos, datas, moedas e duplicidades antes de aprovar.\n\nFonte: help.openai.com, notas de versão do ChatGPT e \"Using ChatGPT for accounting work\" (18/11/2026).\n\nMe conta qual tarefa do financeiro mais toma o seu tempo. ✍️"
+  },
+  "carrossel-95": {
+    "palavras": [
+      "GPT"
+    ],
+    "respostas": [
+      "{u} Bora! 💬 Já te mando o resumo no direct.",
+      "{u} Show! 💬 Te mandei o resumo no direct."
+    ],
+    "direct": "Oi! Aqui é da NEX.IA 👋 Resumo da notícia: em 23/11/2026 a OpenAI informou que uma versão do GPT-6.2 ajustada para a aba de chat do ChatGPT está sendo liberada no mundo todo para os planos Plus, Pro, Business e Enterprise. Segundo a OpenAI, a compreensão de imagens no chat foi de 47,4% (GPT-6) para 71,7% (GPT-6.2), em avaliação da própria empresa, e o modelo lida melhor com pedidos complexos e pesquisa na web. Só o chat muda: os modelos do Work e do Codex seguem os mesmos. No Enterprise, a disponibilidade depende do administrador.\n\nFonte: help.openai.com, notas de versão do ChatGPT (23/11/2026).\n\nMe conta o que você mais pede para o ChatGPT no seu negócio. ✍️"
+  },
+  "carrossel-96": {
+    "palavras": [
+      "APP"
+    ],
+    "respostas": [
+      "{u} Bora! 💬 Já te mando o resumo no direct.",
+      "{u} Show! 💬 Te mandei o resumo no direct."
+    ],
+    "direct": "Oi! Aqui é da NEX.IA 👋 Resumo da notícia: em 24/11/2026 a Anthropic liberou em beta o \"Instalar como app\" no Claude: você descreve um app no chat e instala o artefato no Mac ou no Windows, com janela e ícone próprios (precisa do Claude Desktop atualizado). Disponível nos planos Free, Pro, Max, Ultra e Team; no Enterprise o dono ativa antes. O app pede sua permissão para notificações, atalhos, janela flutuante e acesso total ao computador, e a Anthropic não revisa os apps antes da instalação. Não funciona no Linux, na web nem no celular.\n\nFonte: support.claude.com, notas de versão do Claude e \"Install an artifact as an app\" (24/11/2026).\n\nMe conta que ferramenta pequena você gostaria de ter no seu computador. ✍️"
+  },
+  "carrossel-97": {
+    "palavras": [
+      "LIMITE"
+    ],
+    "respostas": [
+      "{u} Bora! 💬 Já te mando o resumo no direct.",
+      "{u} Show! 💬 Te mandei o resumo no direct."
+    ],
+    "direct": "Oi! Aqui é da NEX.IA 👋 Resumo da notícia: segundo a Central de Ajuda da OpenAI, a partir de dezembro o limite de uso dos planos Plus, Pro e Business do ChatGPT será compartilhado entre o ChatGPT e o Codex, conforme os recursos de agente do Work chegam ao ChatGPT principal. O chat Instant não gasta o limite. O consumo é medido em tokens (modelos mais avançados e tarefas complexas gastam mais) e dá para ver em Configurações > Uso. A OpenAI diz que a maioria não deve esperar mais do que hoje pelo reinício, mas uma pequena parte dos usuários mais intensos pode bater o limite antes. Bateu o limite? Dá para esperar, trocar de plano ou comprar créditos nos recursos elegíveis.\n\nFonte: OpenAI, Central de Ajuda (help.openai.com) e TechCrunch (25/11/2026).\n\nMe conta quanto você usa o ChatGPT no seu negócio. ✍️"
+  },
+  "carrossel-132": {
+    "palavras": [
+      "SPACE"
+    ],
+    "respostas": [
+      "{u} Bora! 💬 Já te mando o resumo no direct.",
+      "{u} Show! 💬 Te mandei o resumo no direct."
+    ],
+    "direct": "Oi! Aqui é da NEX.IA 👋 Resumo da notícia: em 20/11/2026 a OpenAI começou a liberar o Space no ChatGPT Plus (maiores de 18 anos). É o novo lugar das suas páginas, apresentações, imagens e arquivos, e substitui a Biblioteca (os Projetos continuam separados). Você cria páginas a partir de uma conversa, de um modelo ou escrevendo direto, pede ao ChatGPT para mudar a página inteira ou um trecho e compartilha com acesso para ver ou editar, com edição em tempo real. Cria e edita: Pro, Business e Enterprise, e o Plus quando o Space chegar à conta. Os slides estão chegando e as planilhas são \"em breve\". Não há links públicos e quem está no plano gratuito não abre páginas compartilhadas.\n\nFonte: OpenAI, notas de versão do ChatGPT e \"Getting started with Space in ChatGPT\" (help.openai.com), consultado em 27/11/2026.\n\nMe conta que documento você mais monta no seu negócio. ✍️"
+  },
+  "carrossel-133": {
+    "palavras": [
+      "AGENTE"
+    ],
+    "respostas": [
+      "{u} Bora! 💬 Já te mando o resumo no direct.",
+      "{u} Show! 💬 Te mandei o resumo no direct."
+    ],
+    "direct": "Oi! Aqui é da NEX.IA 👋 Resumo da notícia: em 24/11/2026 o Google liberou para todos os servidores MCP e a CLI do Workspace, as portas oficiais para agentes de IA acessarem Gmail, Drive e Agenda, e criou dois níveis de uso: Standard (sem custo, com limites publicados) e Scaled (para limites maiores; cobra só o uso acima da franquia diária). A partir de 01/02/2027, agentes de IA devem usar o MCP ou a CLI, e não chamar as APIs diretamente. A cobrança do Scaled começa em 01/04/2027. O administrador controla o acesso em Segurança > Controles de API no Console de administração, pode exigir confirmação humana em ações sensíveis e vê o registro das ações dos agentes. O anúncio é voltado a desenvolvedores e administradores; se você usa uma ferramenta de IA ligada ao Gmail, pergunte a quem cuida dela se vai se adaptar até fevereiro.\n\nFonte: Google Workspace Updates, \"Simplifying agent access while keeping organizations in control\" (workspaceupdates.googleblog.com), publicado em 24/11/2026, consultado em 28/11/2026.\n\nMe conta se você já usa IA ligada ao seu e-mail. ✍️"
+  },
+  "carrossel-134": {
+    "palavras": [
+      "ARQUIVOS"
+    ],
+    "respostas": [
+      "{u} Bora! 💬 Já te mando o resumo no direct.",
+      "{u} Show! 💬 Te mandei o resumo no direct."
+    ],
+    "direct": "Oi! Aqui é da NEX.IA 👋 Resumo da notícia: em 24/11/2026 a Anthropic liberou em beta a transferência de arquivos com apps conectados no Claude: ele pode enviar arquivos para um app conectado ou salvar arquivos que o app oferece. A liberação é gradual nos planos Pro, Max e Ultra, e nos planos Team e Enterprise vem desligada: um Owner ativa em Configurações da organização > Conectores. Os apps conectados processam os dados na infraestrutura deles, com termos próprios, e o Claude só acessa o que a pessoa já pode ver. Fonte: Anthropic, notas de versão do Claude (support.claude.com/en/articles/12138966-release-notes) e Central de Ajuda (support.claude.com/en/articles/11176164), consultadas em 29/11/2026. Quer ajuda para usar IA com seus arquivos no negócio? É só responder aqui."
+  }
+}

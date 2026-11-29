@@ -1,0 +1,436 @@
+{
+  "fuso": "America/Sao_Paulo",
+  "posts": [
+    {
+      "id": "carrossel-65",
+      "quando": "2026-11-23 06:00",
+      "tema": "SÉRIE Claude em 60 segundos #9: Faça o Claude perguntar antes de responder",
+      "status": "publicado",
+      "instagram": {
+        "id": "17911598694331663",
+        "link": "https://www.instagram.com/p/DgFAtjOjl3p/",
+        "em": "2026-11-23 06:01"
+      },
+      "facebook": {
+        "id": "1522281487990574_1787293406534179",
+        "link": "https://www.facebook.com/1522281487990574_1787293406534179",
+        "em": "2026-11-23 06:01"
+      }
+    },
+    {
+      "id": "carrossel-66",
+      "quando": "2026-11-25 06:00",
+      "tema": "SÉRIE Claude em 60 segundos #10: Guarde o pedido que funcionou",
+      "status": "publicado",
+      "instagram": {
+        "id": "18648735541040971",
+        "link": "https://www.instagram.com/p/DgKKS5tl-i6/",
+        "em": "2026-11-25 06:01"
+      },
+      "facebook": {
+        "id": "1522281487990574_1789742249622628",
+        "link": "https://www.facebook.com/1522281487990574_1789742249622628",
+        "em": "2026-11-25 06:01"
+      }
+    },
+    {
+      "id": "carrossel-80",
+      "quando": "2026-11-22 06:00",
+      "tema": "SÉRIE Claude em 60 segundos #12: Defina o tamanho e o público",
+      "status": "publicado",
+      "instagram": {
+        "id": "17999640291020206",
+        "link": "https://www.instagram.com/p/DgCb5vzF1Cx/",
+        "em": "2026-11-22 06:01"
+      },
+      "facebook": {
+        "id": "1522281487990574_1786084953321691",
+        "link": "https://www.facebook.com/1522281487990574_1786084953321691",
+        "em": "2026-11-22 06:01"
+      }
+    },
+    {
+      "id": "carrossel-81",
+      "quando": "2026-11-24 06:00",
+      "tema": "SÉRIE Claude em 60 segundos #13: Peça para o Claude assumir um papel",
+      "status": "publicado",
+      "instagram": {
+        "id": "18112380803221782",
+        "link": "https://www.instagram.com/p/DgHliCTjNMM/",
+        "em": "2026-11-24 06:02"
+      },
+      "facebook": {
+        "id": "1522281487990574_1788512399745613",
+        "link": "https://www.facebook.com/1522281487990574_1788512399745613",
+        "em": "2026-11-24 06:02"
+      }
+    },
+    {
+      "id": "carrossel-82",
+      "quando": "2026-11-26 06:00",
+      "tema": "SÉRIE Claude em 60 segundos #14: Faça perguntas sobre um documento",
+      "status": "publicado",
+      "instagram": {
+        "id": "18102544700669526",
+        "link": "https://www.instagram.com/p/DgMvMh-Ebtt/",
+        "em": "2026-11-26 06:02"
+      },
+      "facebook": {
+        "id": "1522281487990574_1790977126165807",
+        "link": "https://www.facebook.com/1522281487990574_1790977126165807",
+        "em": "2026-11-26 06:02"
+      }
+    },
+    {
+      "id": "carrossel-83",
+      "quando": "2026-11-27 06:00",
+      "tema": "SÉRIE Claude em 60 segundos #15: Transforme uma reunião em ata",
+      "status": "publicado",
+      "instagram": {
+        "id": "18230611402334839",
+        "link": "https://www.instagram.com/p/DgPT52VoHoz/",
+        "em": "2026-11-27 06:01"
+      },
+      "facebook": {
+        "id": "1522281487990574_1792195049377348",
+        "link": "https://www.facebook.com/1522281487990574_1792195049377348",
+        "em": "2026-11-27 06:02"
+      }
+    },
+    {
+      "id": "carrossel-84",
+      "quando": "2026-11-28 06:00",
+      "tema": "SÉRIE Claude em 60 segundos #16: Peça para apontar o que ele não sabe",
+      "status": "publicado",
+      "instagram": {
+        "id": "18121824752011410",
+        "link": "https://www.instagram.com/p/DgR4s1OjZTg/",
+        "em": "2026-11-28 06:02"
+      },
+      "facebook": {
+        "id": "1522281487990574_1793425439254309",
+        "link": "https://www.facebook.com/1522281487990574_1793425439254309",
+        "em": "2026-11-28 06:02"
+      }
+    },
+    {
+      "id": "carrossel-85",
+      "quando": "2026-11-29 06:00",
+      "tema": "SÉRIE Claude em 60 segundos #17: Compare opções em uma tabela",
+      "status": "publicado",
+      "instagram": {
+        "id": "18028343933927633",
+        "link": "https://www.instagram.com/p/DgUtulLjjar/",
+        "em": "2026-11-29 08:23"
+      },
+      "facebook": {
+        "id": "1522281487990574_1794705415792978",
+        "link": "https://www.facebook.com/1522281487990574_1794705415792978",
+        "em": "2026-11-29 08:23"
+      }
+    },
+    {
+      "id": "carrossel-86",
+      "quando": "2026-11-30 06:00",
+      "tema": "SÉRIE Claude em 60 segundos #18: Organize sua semana por prioridade",
+      "status": "pendente"
+    },
+    {
+      "id": "carrossel-87",
+      "quando": "2026-12-01 06:00",
+      "tema": "SÉRIE Claude em 60 segundos #19: Ajuste só o que não ficou bom",
+      "status": "pendente"
+    },
+    {
+      "id": "carrossel-88",
+      "quando": "2026-12-02 06:00",
+      "tema": "SÉRIE Claude em 60 segundos #20: Monte um plano de estudo",
+      "status": "pendente"
+    },
+    {
+      "id": "carrossel-91",
+      "quando": "2026-11-21 08:13",
+      "tema": "NOTÍCIA: o app do Gemini para Mac agora usa o computador por você, o computer use (Google, 19/11)",
+      "status": "publicado",
+      "instagram": {
+        "id": "18128757691907723",
+        "link": "https://www.instagram.com/p/DgAHBBQjYdv/",
+        "em": "2026-11-21 08:20"
+      },
+      "facebook": {
+        "id": "1522281487990574_1784991313431055",
+        "link": "https://www.facebook.com/1522281487990574_1784991313431055",
+        "em": "2026-11-21 08:20"
+      }
+    },
+    {
+      "id": "carrossel-92",
+      "quando": "2026-11-22 08:13",
+      "tema": "NOTÍCIA: o Claude agora usa o computador por você nos planos Team e Enterprise, o computer use em beta (Anthropic, 20/11)",
+      "status": "publicado",
+      "instagram": {
+        "id": "18032289932863543",
+        "link": "https://www.instagram.com/p/DgCruQ9nztm/",
+        "em": "2026-11-22 08:20"
+      },
+      "facebook": {
+        "id": "1522281487990574_1786203423309844",
+        "link": "https://www.facebook.com/1522281487990574_1786203423309844",
+        "em": "2026-11-22 08:20"
+      }
+    },
+    {
+      "id": "carrossel-93",
+      "quando": "2026-11-23 08:13",
+      "tema": "NOTÍCIA: o ChatGPT ganha o plugin Accounting, que ajuda a conciliar lançamentos e preparar o fechamento do mês (OpenAI, 18/11)",
+      "status": "publicado",
+      "instagram": {
+        "id": "18127631488904758",
+        "link": "https://www.instagram.com/p/DgFQkz2F7vd/",
+        "em": "2026-11-23 08:20"
+      },
+      "facebook": {
+        "id": "1522281487990574_1787410813189105",
+        "link": "https://www.facebook.com/1522281487990574_1787410813189105",
+        "em": "2026-11-23 08:20"
+      }
+    },
+    {
+      "id": "carrossel-94",
+      "quando": "2026-11-23 14:20",
+      "tema": "VENDA: Black Friday, capa de jogo (imagem única, Luis como personagem)",
+      "status": "publicado",
+      "regra": "carrossel-30",
+      "instagram": {
+        "id": "18199399102397875",
+        "link": "https://www.instagram.com/p/DgF54ZdDi81/",
+        "em": "já existia"
+      },
+      "facebook": {
+        "id": "1522281487990574_1787770106486509",
+        "link": "https://www.facebook.com/1522281487990574_1787770106486509",
+        "em": "já existia"
+      }
+    },
+    {
+      "id": "carrossel-95",
+      "quando": "2026-11-24 08:13",
+      "tema": "NOTÍCIA: o ChatGPT ganha o GPT-6.2 no chat, para Plus, Pro, Business e Enterprise (OpenAI, 23/11)",
+      "status": "publicado",
+      "instagram": {
+        "id": "18364589944220402",
+        "link": "https://www.instagram.com/p/DgH1Tk0jcA5/",
+        "em": "2026-11-24 08:19"
+      },
+      "facebook": {
+        "id": "1522281487990574_1788630623067124",
+        "link": "https://www.facebook.com/1522281487990574_1788630623067124",
+        "em": "2026-11-24 08:19"
+      }
+    },
+    {
+      "id": "carrossel-96",
+      "quando": "2026-11-25 08:13",
+      "tema": "NOTÍCIA: o Claude agora instala artefatos como apps no Mac e no Windows (Anthropic, 24/11)",
+      "status": "publicado",
+      "instagram": {
+        "id": "18110587666952488",
+        "link": "https://www.instagram.com/p/DgKaLquDFix/",
+        "em": "2026-11-25 08:20"
+      },
+      "facebook": {
+        "id": "1522281487990574_1789868676276652",
+        "link": "https://www.facebook.com/1522281487990574_1789868676276652",
+        "em": "2026-11-25 08:20"
+      }
+    },
+    {
+      "id": "carrossel-97",
+      "quando": "2026-11-26 08:13",
+      "tema": "NOTÍCIA: o ChatGPT passa a ter um limite de uso compartilhado entre ChatGPT e Codex nos planos Plus, Pro e Business a partir de dezembro (OpenAI, 25/11)",
+      "status": "publicado",
+      "instagram": {
+        "id": "18122148076964333",
+        "link": "https://www.instagram.com/p/DgM-_NMIFrp/",
+        "em": "2026-11-26 08:20"
+      },
+      "facebook": {
+        "id": "1522281487990574_1791107606152759",
+        "link": "https://www.facebook.com/1522281487990574_1791107606152759",
+        "em": "2026-11-26 08:20"
+      }
+    },
+    {
+      "id": "carrossel-120",
+      "quando": "2026-11-27 08:00",
+      "tema": "VENDA Black Friday (visual NEX.IA): bf-aprenda-claude",
+      "status": "publicado",
+      "regra": "carrossel-30",
+      "instagram": {
+        "id": "18134880178838514",
+        "link": "https://www.instagram.com/p/DgPhldLI0VX/",
+        "em": "2026-11-27 08:01"
+      },
+      "facebook": {
+        "id": "1522281487990574_1792297009367152",
+        "link": "https://www.facebook.com/1522281487990574_1792297009367152",
+        "em": "2026-11-27 08:01"
+      }
+    },
+    {
+      "id": "carrossel-121",
+      "quando": "2026-11-27 12:00",
+      "tema": "VENDA Black Friday (jogo): jogo-procurado",
+      "status": "publicado",
+      "regra": "carrossel-30",
+      "instagram": {
+        "id": "18130262059686876",
+        "link": "https://www.instagram.com/p/DgP9DF9GA8j/",
+        "em": "2026-11-27 12:01"
+      },
+      "facebook": {
+        "id": "1522281487990574_1792563219340531",
+        "link": "https://www.facebook.com/1522281487990574_1792563219340531",
+        "em": "2026-11-27 12:01"
+      }
+    },
+    {
+      "id": "carrossel-122",
+      "quando": "2026-11-27 18:00",
+      "tema": "VENDA Black Friday (visual NEX.IA): bf-o-que-voce-leva",
+      "status": "publicado",
+      "regra": "carrossel-30",
+      "instagram": {
+        "id": "18099632798441365",
+        "link": "https://www.instagram.com/p/DgQmPekI0_D/",
+        "em": "2026-11-27 18:01"
+      },
+      "facebook": {
+        "id": "1522281487990574_1792895342640652",
+        "link": "https://www.facebook.com/1522281487990574_1792895342640652",
+        "em": "2026-11-27 18:01"
+      }
+    },
+    {
+      "id": "carrossel-123",
+      "quando": "2026-11-28 08:00",
+      "tema": "VENDA Black Friday (visual NEX.IA): bf-sem-programar",
+      "status": "publicado",
+      "regra": "carrossel-30",
+      "instagram": {
+        "id": "18655390024000245",
+        "link": "https://www.instagram.com/p/DgSGX9FjahN/",
+        "em": "2026-11-28 08:01"
+      },
+      "facebook": {
+        "id": "1522281487990574_1793524532577733",
+        "link": "https://www.facebook.com/1522281487990574_1793524532577733",
+        "em": "2026-11-28 08:01"
+      }
+    },
+    {
+      "id": "carrossel-124",
+      "quando": "2026-11-29 08:35",
+      "tema": "VENDA Black Friday (jogo): jogo-loading",
+      "status": "publicado",
+      "regra": "carrossel-30",
+      "instagram": {
+        "id": "18650663263065504",
+        "link": "https://www.instagram.com/p/DgUvCoTDmtQ/",
+        "em": "2026-11-29 08:35"
+      },
+      "facebook": {
+        "id": "1522281487990574_1794716242458562",
+        "link": "https://www.facebook.com/1522281487990574_1794716242458562",
+        "em": "2026-11-29 08:35"
+      }
+    },
+    {
+      "id": "carrossel-125",
+      "quando": "2026-11-29 09:30",
+      "tema": "VENDA Black Friday (visual NEX.IA): bf-garantia",
+      "status": "pendente",
+      "regra": "carrossel-30"
+    },
+    {
+      "id": "carrossel-126",
+      "quando": "2026-11-29 11:00",
+      "tema": "VENDA Black Friday (visual NEX.IA): bf-pague-uma-vez",
+      "status": "pendente",
+      "regra": "carrossel-30"
+    },
+    {
+      "id": "carrossel-127",
+      "quando": "2026-11-29 13:00",
+      "tema": "VENDA Black Friday (jogo): jogo-habilidades",
+      "status": "pendente",
+      "regra": "carrossel-30"
+    },
+    {
+      "id": "carrossel-128",
+      "quando": "2026-11-29 17:00",
+      "tema": "VENDA Black Friday (visual NEX.IA): bf-para-quem-e",
+      "status": "pendente",
+      "regra": "carrossel-30"
+    },
+    {
+      "id": "carrossel-129",
+      "quando": "2026-11-30 08:00",
+      "tema": "VENDA Black Friday (visual NEX.IA): bf-pedidos-prontos",
+      "status": "pendente",
+      "regra": "carrossel-30"
+    },
+    {
+      "id": "carrossel-130",
+      "quando": "2026-11-30 12:00",
+      "tema": "VENDA Black Friday (jogo): jogo-missao-cumprida",
+      "status": "pendente",
+      "regra": "carrossel-30"
+    },
+    {
+      "id": "carrossel-131",
+      "quando": "2026-11-30 18:00",
+      "tema": "VENDA Black Friday (visual NEX.IA): bf-garanta-o-seu",
+      "status": "pendente",
+      "regra": "carrossel-30"
+    },
+    {
+      "id": "carrossel-132",
+      "quando": "2026-11-27 08:12",
+      "tema": "NOTÍCIA: o ChatGPT ganha o Space, um espaço para páginas e documentos feitos com a IA, chegando ao Plus (OpenAI, 20/11)",
+      "status": "publicado",
+      "instagram": {
+        "id": "18382584679242884",
+        "link": "https://www.instagram.com/p/DgPjpU4o6IP/",
+        "em": "2026-11-27 08:19"
+      },
+      "facebook": {
+        "id": "1522281487990574_1792313919365461",
+        "link": "https://www.facebook.com/1522281487990574_1792313919365461",
+        "em": "2026-11-27 08:19"
+      }
+    },
+    {
+      "id": "carrossel-133",
+      "quando": "2026-11-28 08:13",
+      "tema": "NOTÍCIA: o Google libera MCP e CLI do Workspace para agentes de IA e cria regras de uso para Gmail, Drive e Agenda (Google, 24/11)",
+      "status": "publicado",
+      "instagram": {
+        "id": "18112691707917658",
+        "link": "https://www.instagram.com/p/DgSIlPkIH8Q/",
+        "em": "2026-11-28 08:20"
+      },
+      "facebook": {
+        "id": "1522281487990574_1793541205909399",
+        "link": "https://www.facebook.com/1522281487990574_1793541205909399",
+        "em": "2026-11-28 08:20"
+      }
+    },
+    {
+      "id": "carrossel-134",
+      "quando": "2026-11-29 15:00",
+      "tema": "NOTÍCIA: o Claude agora envia e salva arquivos em apps conectados, em beta (Anthropic, 24/11)",
+      "status": "pendente"
+    }
+  ]
+}

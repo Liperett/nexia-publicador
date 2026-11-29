@@ -1,0 +1,59 @@
+# Atendimento automático da NEX.IA (Instagram + Facebook), com o PC desligado.
+# 1. responder.py: responde aos comentários com palavra-chave (direct + comentário)
+# 2. assistente.py: o Claude continua as conversas no direct/Messenger e encaminha ao WhatsApp do Luis
+# 0. publicar.py agenda: publica o que estiver agendado fora das 6h (ex.: 19h30), no máximo 1 por execução
+# Disparo principal: cron-job.org chama a API do GitHub (workflow_dispatch) a cada 15 min, das 7h às 21h45
+# de Brasília. O agendador do próprio GitHub atrasa horas ou pula execuções, por isso fica só como reserva.
+# Repositório público: minutos do Actions ilimitados e grátis (migrado em 29/11/2026, o privado esgotou os 2.000 min).
+name: Atender NEX.IA
+
+on:
+  workflow_dispatch: {}
+  schedule:
+    - cron: "17 14,22 * * *"   # reserva: 11h17 e 19h17 de Brasília
+
+concurrency:
+  group: atender-nexia
+  cancel-in-progress: false
+
+permissions:
+  contents: write   # salva o estado do assistente (só hashes das mensagens enviadas)
+
+jobs:
+  atender:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    env:
+      NEXIA_PAGE_TOKEN: ${{ secrets.NEXIA_PAGE_TOKEN }}
+      NEXIA_IG_ID: ${{ secrets.NEXIA_IG_ID }}
+      ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+      CALLMEBOT_APIKEY: ${{ secrets.CALLMEBOT_APIKEY }}
+      ASSISTENTE_PROMPT: ${{ secrets.ASSISTENTE_PROMPT }}
+      ASSISTENTE_CONFIG: ${{ secrets.ASSISTENTE_CONFIG }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -r publicador/requirements.txt
+
+      - name: Publicar posts agendados fora das 6h
+        run: python publicador/publicar.py agenda
+        continue-on-error: true
+
+      - name: Responder comentários
+        working-directory: publicador
+        run: python responder.py
+        continue-on-error: true
+
+      - name: Assistente de conversas (Claude)
+        working-directory: publicador
+        run: python assistente.py
+
+      - name: Salvar estado do assistente
+        if: always()
+        run: |
+          git config user.name "nexia-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add publicador/estado_assistente.json publicador/agenda.json 2>/dev/null || true
+          git diff --cached --quiet || (git commit -m "assistente: estado e agenda" && git pull --rebase && git push)
