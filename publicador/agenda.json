@@ -506,7 +506,17 @@
       "id": "carrossel-135",
       "quando": "2026-11-30 08:13",
       "tema": "NOTÍCIA: o Microsoft 365 Copilot passa a ser vendido sem exigir assinatura base do Microsoft 365, a partir de 1º/12 (Microsoft)",
-      "status": "pendente"
+      "status": "publicado",
+      "instagram": {
+        "id": "17953227159346069",
+        "link": "https://www.instagram.com/p/DgXSG_QjqUt/",
+        "em": "2026-11-30 08:20"
+      },
+      "facebook": {
+        "id": "1522281487990574_1795894679007385",
+        "link": "https://www.facebook.com/1522281487990574_1795894679007385",
+        "em": "2026-11-30 08:20"
+      }
     }
   ]
 }
