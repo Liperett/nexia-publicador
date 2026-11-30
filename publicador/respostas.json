@@ -924,5 +924,15 @@
       "{u} Show! 💬 Te mandei o resumo no direct."
     ],
     "direct": "Oi! Aqui é da NEX.IA 👋 Resumo da notícia: em 24/11/2026 a Anthropic liberou em beta a transferência de arquivos com apps conectados no Claude: ele pode enviar arquivos para um app conectado ou salvar arquivos que o app oferece. A liberação é gradual nos planos Pro, Max e Ultra, e nos planos Team e Enterprise vem desligada: um Owner ativa em Configurações da organização > Conectores. Os apps conectados processam os dados na infraestrutura deles, com termos próprios, e o Claude só acessa o que a pessoa já pode ver. Fonte: Anthropic, notas de versão do Claude (support.claude.com/en/articles/12138966-release-notes) e Central de Ajuda (support.claude.com/en/articles/11176164), consultadas em 29/11/2026. Quer ajuda para usar IA com seus arquivos no negócio? É só responder aqui."
+  },
+  "carrossel-135": {
+    "palavras": [
+      "COPILOT"
+    ],
+    "respostas": [
+      "{u} Bora! 💬 Já te mando o resumo no direct.",
+      "{u} Show! 💬 Te mandei o resumo no direct."
+    ],
+    "direct": "Oi! Aqui é da NEX.IA 👋 Resumo da notícia: a Microsoft informou a parceiros que, a partir de 01/12/2026, as novas compras do Microsoft 365 Copilot e do Copilot Business podem ser feitas sem uma assinatura base qualificada do Microsoft 365. As ofertas novas têm o mesmo preço das atuais e substituem as de complemento (add-on) nas novas compras. Quem já assina não precisa fazer nada: preço, renovação e serviço não mudam. Os recursos do Copilot continuam dependendo dos apps e serviços do Microsoft 365 que a empresa tem licenciados. Antes de contratar, confirme a oferta e as condições com seu parceiro Microsoft. Fonte: Microsoft, Partner Center, anúncios de outubro de 2026 (learn.microsoft.com/partner-center/announcements/2026-october), consultado em 30/11/2026."
   }
 }
