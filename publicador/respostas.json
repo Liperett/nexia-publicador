@@ -934,5 +934,15 @@
       "{u} Show! 💬 Te mandei o resumo no direct."
     ],
     "direct": "Oi! Aqui é da NEX.IA 👋 Resumo da notícia: a Microsoft informou a parceiros que, a partir de 01/12/2026, as novas compras do Microsoft 365 Copilot e do Copilot Business podem ser feitas sem uma assinatura base qualificada do Microsoft 365. As ofertas novas têm o mesmo preço das atuais e substituem as de complemento (add-on) nas novas compras. Quem já assina não precisa fazer nada: preço, renovação e serviço não mudam. Os recursos do Copilot continuam dependendo dos apps e serviços do Microsoft 365 que a empresa tem licenciados. Antes de contratar, confirme a oferta e as condições com seu parceiro Microsoft. Fonte: Microsoft, Partner Center, anúncios de outubro de 2026 (learn.microsoft.com/partner-center/announcements/2026-october), consultado em 30/11/2026."
+  },
+  "carrossel-136": {
+    "palavras": [
+      "PROJETOS"
+    ],
+    "respostas": [
+      "{u} Bora! 💬 Já te mando o resumo no direct.",
+      "{u} Show! 💬 Te mandei o resumo no direct."
+    ],
+    "direct": "Oi! Aqui é da NEX.IA 👋 Resumo da notícia: em 30/11/2026 a Anthropic liberou em beta a nova versão de Projects nos planos Team e Enterprise do Claude. Cada projeto vira uma única conversa e o Claude divide o trabalho em threads paralelas que rodam na nuvem, seguem mesmo se você fechar o notebook e avisam o que foi concluído e o que depende de você. Um Owner liga em Organization settings; em organizações Team elegíveis, a nova versão começa a ser ativada por padrão em 9 de dezembro, a menos que o Owner escolha \"Keep disabled\". Projetos existentes continuam na versão atual e projetos da nova versão não podem ser compartilhados com outros membros. Fonte: Anthropic, notas de versão do Claude (support.claude.com/en/articles/12138966-release-notes) e Central de Ajuda, Projects (support.claude.com/en/articles/9517075-claude-s-projects), consultadas em 01/12/2026. Quer ajuda para usar IA em equipe no seu negócio? É só responder aqui."
   }
 }
