@@ -944,5 +944,15 @@
       "{u} Show! 💬 Te mandei o resumo no direct."
     ],
     "direct": "Oi! Aqui é da NEX.IA 👋 Resumo da notícia: em 30/11/2026 a Anthropic liberou em beta a nova versão de Projects nos planos Team e Enterprise do Claude. Cada projeto vira uma única conversa e o Claude divide o trabalho em threads paralelas que rodam na nuvem, seguem mesmo se você fechar o notebook e avisam o que foi concluído e o que depende de você. Um Owner liga em Organization settings; em organizações Team elegíveis, a nova versão começa a ser ativada por padrão em 9 de dezembro, a menos que o Owner escolha \"Keep disabled\". Projetos existentes continuam na versão atual e projetos da nova versão não podem ser compartilhados com outros membros. Fonte: Anthropic, notas de versão do Claude (support.claude.com/en/articles/12138966-release-notes) e Central de Ajuda, Projects (support.claude.com/en/articles/9517075-claude-s-projects), consultadas em 01/12/2026. Quer ajuda para usar IA em equipe no seu negócio? É só responder aqui."
+  },
+  "carrossel-137": {
+    "palavras": [
+      "PRIVACIDADE"
+    ],
+    "respostas": [
+      "{u} Bora! 💬 Já te mando o resumo no direct.",
+      "{u} Show! 💬 Te mandei o resumo no direct."
+    ],
+    "direct": "Oi! Aqui é da NEX.IA 👋 Resumo da notícia: em 30/11/2026 o Google anunciou um controle novo no Search Services History. Dá para manter o histórico ligado e recusar que a atividade futura no Google Search, no Maps e no Shopping seja usada para treinar modelos de IA generativa. Antes, era preciso desligar o histórico. O recurso chega ao mundo todo nos próximos meses, então pode ainda não aparecer na sua conta. Onde fica: My Google Activity > Search Services History. Vale só para o futuro: dados já usados no treino ficam desvinculados da conta e retidos por até 4 anos, e a atividade ainda pode ser usada se você enviar feedback ou por segurança. Fonte: Google, blog oficial (blog.google/products-and-platforms/products/search/search-services-history-controls) e Central de Ajuda do Google (support.google.com/websearch/answer/17024959), consultados em 02/12/2026. Quer ajuda para usar IA com segurança no seu negócio? É só responder aqui."
   }
 }
