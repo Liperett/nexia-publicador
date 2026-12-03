@@ -626,7 +626,12 @@
       "id": "carrossel-160",
       "quando": "2026-12-03 19:00",
       "tema": "VENDA: o que é a Academia NEX.IA",
-      "status": "pendente"
+      "status": "pendente",
+      "instagram": {
+        "id": "17912091141334247",
+        "link": "https://www.instagram.com/p/DggJ1WmEaYZ/",
+        "em": "2026-12-03 19:01"
+      }
     },
     {
       "id": "carrossel-140",
