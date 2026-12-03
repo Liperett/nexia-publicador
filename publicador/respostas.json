@@ -954,5 +954,15 @@
       "{u} Show! 💬 Te mandei o resumo no direct."
     ],
     "direct": "Oi! Aqui é da NEX.IA 👋 Resumo da notícia: em 30/11/2026 o Google anunciou um controle novo no Search Services History. Dá para manter o histórico ligado e recusar que a atividade futura no Google Search, no Maps e no Shopping seja usada para treinar modelos de IA generativa. Antes, era preciso desligar o histórico. O recurso chega ao mundo todo nos próximos meses, então pode ainda não aparecer na sua conta. Onde fica: My Google Activity > Search Services History. Vale só para o futuro: dados já usados no treino ficam desvinculados da conta e retidos por até 4 anos, e a atividade ainda pode ser usada se você enviar feedback ou por segurança. Fonte: Google, blog oficial (blog.google/products-and-platforms/products/search/search-services-history-controls) e Central de Ajuda do Google (support.google.com/websearch/answer/17024959), consultados em 02/12/2026. Quer ajuda para usar IA com segurança no seu negócio? É só responder aqui."
+  },
+  "carrossel-138": {
+    "palavras": [
+      "CRIPTOGRAFIA"
+    ],
+    "respostas": [
+      "{u} Bora! 💬 Já te mando o resumo no direct.",
+      "{u} Show! 💬 Te mandei o resumo no direct."
+    ],
+    "direct": "Oi! Aqui é da NEX.IA 👋 Resumo da notícia: em 2/12/2026 o governo dos EUA (ONCD, NSA e CISA) informou que empresas americanas de IA revelaram descobertas que afetam a segurança de parte da criptografia em uso. A avaliação oficial é que os avanços recentes não representam uma ameaça imediata e generalizada, mas o governo pede que se atualize a infraestrutura digital o quanto antes. No mesmo dia, Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI e Oracle publicaram uma nota conjunta apoiando a migração para os padrões de criptografia pós-quântica do NIST. Ninguém quebrou a criptografia usada hoje, e os algoritmos usados em criptomoedas não foram quebrados, segundo a orientação. Isto não é recomendação de investimento. Fonte: CISA (cisa.gov, Joint Statement on Recent Advances in Cryptographic and Cybersecurity Capabilities), nota conjunta das empresas (openai.com/index/joint-statement-post-quantum-cryptography) e The Record (therecord.media), consultados em 03/12/2026. Quer ajuda para usar IA com segurança no seu negócio? É só responder aqui."
   }
 }
