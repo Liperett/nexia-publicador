@@ -887,6 +887,12 @@
       "quando": "2026-12-23 19:00",
       "tema": "VENDA: resumo da oferta da Academia NEX.IA",
       "status": "pendente"
+    },
+    {
+      "id": "carrossel-181",
+      "quando": "2026-12-04 08:14",
+      "tema": "NOTÍCIA: o ChatGPT libera os dots, agentes sempre ligados, em todo o mundo nos planos Plus, Pro e Business (OpenAI, 02/12)",
+      "status": "pendente"
     }
   ]
 }
