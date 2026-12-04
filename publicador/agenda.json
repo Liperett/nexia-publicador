@@ -658,7 +658,17 @@
       "id": "carrossel-161",
       "quando": "2026-12-04 19:00",
       "tema": "VENDA: para quem nunca usou IA",
-      "status": "pendente"
+      "status": "publicado",
+      "instagram": {
+        "id": "17920342908470327",
+        "link": "https://www.instagram.com/p/Dgiunt4m0pr/",
+        "em": "2026-12-04 19:00"
+      },
+      "facebook": {
+        "id": "1522281487990574_1801449571785229",
+        "link": "https://www.facebook.com/1522281487990574_1801449571785229",
+        "em": "2026-12-04 19:01"
+      }
     },
     {
       "id": "carrossel-141",
