@@ -690,7 +690,17 @@
       "id": "carrossel-162",
       "quando": "2026-12-05 19:00",
       "tema": "VENDA: garantia de 7 dias",
-      "status": "pendente"
+      "status": "publicado",
+      "instagram": {
+        "id": "18081651278760156",
+        "link": "https://www.instagram.com/p/DglTb1UDLm6/",
+        "em": "2026-12-05 19:01"
+      },
+      "facebook": {
+        "id": "1522281487990574_1802715328325320",
+        "link": "https://www.facebook.com/1522281487990574_1802715328325320",
+        "em": "2026-12-05 19:01"
+      }
     },
     {
       "id": "carrossel-142",
