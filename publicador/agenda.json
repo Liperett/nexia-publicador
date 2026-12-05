@@ -928,7 +928,17 @@
       "id": "carrossel-182",
       "quando": "2026-12-05 08:13",
       "tema": "NOTÍCIA: o Claude Design passa a viver dentro do Claude e o site separado fecha em 14/12 (Anthropic, 01/12)",
-      "status": "pendente"
+      "status": "publicado",
+      "instagram": {
+        "id": "18146426611610089",
+        "link": "https://www.instagram.com/p/DgkKIs4mtO7/",
+        "em": "2026-12-05 08:20"
+      },
+      "facebook": {
+        "id": "1522281487990574_1802091505054369",
+        "link": "https://www.facebook.com/1522281487990574_1802091505054369",
+        "em": "2026-12-05 08:20"
+      }
     }
   ]
 }
