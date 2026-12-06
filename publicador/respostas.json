@@ -1404,5 +1404,16 @@
       "{u} Olha o seu direct, te mandei os detalhes da mudança do Claude Design. 📩"
     ],
     "direct": "Oi! Aqui é da NEX.IA 👋 Resumo da notícia:\n\nEm 01/12/2026, a Anthropic avisou que o Claude Design agora vive dentro do Claude, como um tipo de artefato. O site separado, claude.ai/design, fecha em 14/12/2026.\n\nProjetos podem ser movidos pelo dono (abra o projeto em claude.ai/design e confirme a mudança); sistemas de design se movem pela página Artifacts. Conversas e comentários não vão junto, e mover não tem volta: a cópia antiga vira só leitura. Para guardar uma cópia, exporte o projeto em .zip (Share > Project HTML).\n\nFonte: claude.com/changelog e support.claude.com (artigo \"Move from standalone Claude Design to Claude\"), consultados em 05/12/2026.\n\nSe quiser ajuda para usar IA no seu negócio, me conta o seu ramo aqui. ✍️"
+  },
+  "carrossel-183": {
+    "palavras": [
+      "RELOGIO",
+      "RELÓGIO"
+    ],
+    "respostas": [
+      "{u} Mandei o resumo da notícia no seu direct! ⌚",
+      "{u} Olha o seu direct, te mandei os detalhes do Claude no Apple Watch. 📩"
+    ],
+    "direct": "Oi! Aqui é da NEX.IA 👋 Resumo da notícia:\n\nEm 01/12/2026, a Anthropic liberou o Claude para Apple Watch, com conversa por voz, nos planos Free, Pro, Max, Ultra, Team e Enterprise (no Enterprise, o dono precisa ativar).\n\nPrecisa de watchOS 26 ou mais novo e do Claude para iOS atualizado no iPhone pareado. O relógio funciona sem o iPhone por perto quando tem Wi-Fi ou celular, e a cada cerca de 14 dias precisa do iPhone por perto para entrar de novo. Dá para trocar voz, idioma, velocidade e modelo. O Claude não cria nem muda eventos e lembretes pelo relógio.\n\nFonte: claude.com/changelog e support.claude.com (artigo \"Use Claude for Apple Watch\"), consultados em 06/12/2026.\n\nSe quiser ajuda para usar IA no seu negócio, me conta o seu ramo aqui. ✍️"
   }
 }
