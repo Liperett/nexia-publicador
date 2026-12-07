@@ -1415,5 +1415,15 @@
       "{u} Olha o seu direct, te mandei os detalhes do Claude no Apple Watch. 📩"
     ],
     "direct": "Oi! Aqui é da NEX.IA 👋 Resumo da notícia:\n\nEm 01/12/2026, a Anthropic liberou o Claude para Apple Watch, com conversa por voz, nos planos Free, Pro, Max, Ultra, Team e Enterprise (no Enterprise, o dono precisa ativar).\n\nPrecisa de watchOS 26 ou mais novo e do Claude para iOS atualizado no iPhone pareado. O relógio funciona sem o iPhone por perto quando tem Wi-Fi ou celular, e a cada cerca de 14 dias precisa do iPhone por perto para entrar de novo. Dá para trocar voz, idioma, velocidade e modelo. O Claude não cria nem muda eventos e lembretes pelo relógio.\n\nFonte: claude.com/changelog e support.claude.com (artigo \"Use Claude for Apple Watch\"), consultados em 06/12/2026.\n\nSe quiser ajuda para usar IA no seu negócio, me conta o seu ramo aqui. ✍️"
+  },
+  "carrossel-184": {
+    "palavras": [
+      "SIGILO"
+    ],
+    "respostas": [
+      "{u} Mandei o resumo da notícia no seu direct! 🔒",
+      "{u} Olha o seu direct, te mandei os detalhes da notícia do Claude. 📩"
+    ],
+    "direct": "Oi! Aqui é da NEX.IA 👋 Resumo da notícia:\n\nEm 02/12/2026, a Anthropic liberou para todos do plano Enterprise o bloqueio de arquivos e e-mails por rótulo de sensibilidade do Microsoft Purview. O dono da conta escolhe quais rótulos o Claude não pode abrir, até 48 por empresa, e as mudanças costumam chegar em cerca de 30 minutos.\n\nVale no conector do Microsoft 365 e no Claude para Word, Excel, PowerPoint e Outlook. Vem desligado por padrão (um dono ativa nas configurações) e não vale para contas com HIPAA. Não cobre arquivos enviados direto no chat, texto colado nem mensagens do Teams. A Anthropic diz que é um filtro de melhor esforço e não substitui os controles de acesso da empresa.\n\nFonte: claude.com/changelog e support.claude.com (artigo \"Block files and email from Claude by sensitivity label\"), consultados em 07/12/2026.\n\nSe quiser ajuda para usar IA no seu negócio com segurança, me conta o seu ramo aqui. ✍️"
   }
 }
