@@ -818,7 +818,17 @@
       "id": "carrossel-166",
       "quando": "2026-12-09 19:00",
       "tema": "VENDA: IA para redes sociais",
-      "status": "pendente"
+      "status": "publicado",
+      "instagram": {
+        "id": "18100022189146663",
+        "link": "https://www.instagram.com/p/DgvmojIDNyp/",
+        "em": "2026-12-09 19:01"
+      },
+      "facebook": {
+        "id": "1522281487990574_1807950991135087",
+        "link": "https://www.facebook.com/1522281487990574_1807950991135087",
+        "em": "2026-12-09 19:01"
+      }
     },
     {
       "id": "carrossel-146",
