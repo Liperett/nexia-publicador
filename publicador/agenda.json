@@ -850,7 +850,17 @@
       "id": "carrossel-167",
       "quando": "2026-12-10 19:00",
       "tema": "VENDA: IA para organizar a rotina",
-      "status": "pendente"
+      "status": "publicado",
+      "instagram": {
+        "id": "17935879956164856",
+        "link": "https://www.instagram.com/p/DgyLaXgDV4J/",
+        "em": "2026-12-10 19:01"
+      },
+      "facebook": {
+        "id": "1522281487990574_1809195651010621",
+        "link": "https://www.facebook.com/1522281487990574_1809195651010621",
+        "em": "2026-12-10 19:01"
+      }
     },
     {
       "id": "carrossel-147",
