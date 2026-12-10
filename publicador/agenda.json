@@ -834,7 +834,17 @@
       "id": "carrossel-146",
       "quando": "2026-12-10 06:00",
       "tema": "SÉRIE Claude em 60 segundos #28: Mude o tom do texto",
-      "status": "pendente"
+      "status": "publicado",
+      "instagram": {
+        "id": "18139296505798343",
+        "link": "https://www.instagram.com/p/DgwyLCClKQT/",
+        "em": "2026-12-10 06:01"
+      },
+      "facebook": {
+        "id": "1522281487990574_1808450047751848",
+        "link": "https://www.facebook.com/1522281487990574_1808450047751848",
+        "em": "2026-12-10 06:01"
+      }
     },
     {
       "id": "carrossel-167",
