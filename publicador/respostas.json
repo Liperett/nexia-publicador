@@ -1445,5 +1445,15 @@
       "{u} Olha o seu direct, te mandei os detalhes da notícia do Google Pics. 📩"
     ],
     "direct": "Oi! Aqui é da NEX.IA 👋 Resumo da notícia: em 08/12/2026, o Google anunciou que o Google Pics, editor de imagens do Workspace, passa a usar o Nano Banana 3, com edição por camadas (objetos viram camadas que dá para mover, redimensionar, girar e cortar), remover ou trocar objetos com um clique e remoção de fundo em um clique.\n\n💳 Vale para Business Standard e Plus, Enterprise Standard e Plus e Google AI Pro e Ultra.\n🇺🇸 Os recursos novos estão só em inglês por enquanto.\n⏳ Liberação gradual: desde 08/12 (Rápida) e a partir de 15/12 (Programada), de 1 a 3 dias para aparecer.\n\nFonte: Google (workspaceupdates.googleblog.com, post de 08/12/2026), consultado em 09/12/2026.\n\nSe quiser ajuda para usar IA e ferramentas no seu negócio, me conta o seu ramo aqui. ✍️"
+  },
+  "carrossel-187": {
+    "palavras": [
+      "CONTABIL"
+    ],
+    "respostas": [
+      "{u} Mandei o resumo da notícia no seu direct! 🧾",
+      "{u} Olha o seu direct, te mandei os detalhes da notícia do Claude com o QuickBooks. 📩"
+    ],
+    "direct": "Oi! Aqui é da NEX.IA 👋 Resumo da notícia:\n\nEm 08/12/2026, a Anthropic liberou o plugin Intuit QuickBooks no Claude. Ele categoriza transações, casa com notas e contas a pagar, concilia contas com o extrato e puxa relatórios de lucro e perda e de fluxo de caixa.\n\nPara ativar: Plugins > buscar QuickBooks > Intuit QuickBooks > Adicionar. Você escolhe quando o Claude pergunta antes de mudar algo (algumas configurações deixam ele agir sem perguntar). A página oficial diz que está disponível em todos os planos nos Estados Unidos, na web e no desktop; não há anúncio para o Brasil. O conector antigo sai do diretório em 22/12/2026 e para de funcionar em janeiro de 2027.\n\nFonte: claude.com/changelog e claude.com/connectors, consultados em 10/12/2026.\n\nSe quiser ajuda para usar IA no seu negócio, me conta o seu ramo aqui. ✍️"
   }
 }
