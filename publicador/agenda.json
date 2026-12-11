@@ -1144,7 +1144,17 @@
       "id": "carrossel-188",
       "quando": "2026-12-11 08:12",
       "tema": "NOTÍCIA: o Claude Duet, agente que trabalha sozinho, sai da prévia e abre para os planos pagos em mais de 150 países (Anthropic, 10/12)",
-      "status": "pendente"
+      "status": "publicado",
+      "instagram": {
+        "id": "18124727854972021",
+        "link": "https://www.instagram.com/p/DgzmukwjBDy/",
+        "em": "2026-12-11 08:19"
+      },
+      "facebook": {
+        "id": "1522281487990574_1809820427614810",
+        "link": "https://www.facebook.com/1522281487990574_1809820427614810",
+        "em": "2026-12-11 08:19"
+      }
     }
   ]
 }
