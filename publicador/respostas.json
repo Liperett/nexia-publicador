@@ -1455,5 +1455,15 @@
       "{u} Olha o seu direct, te mandei os detalhes da notícia do Claude com o QuickBooks. 📩"
     ],
     "direct": "Oi! Aqui é da NEX.IA 👋 Resumo da notícia:\n\nEm 08/12/2026, a Anthropic liberou o plugin Intuit QuickBooks no Claude. Ele categoriza transações, casa com notas e contas a pagar, concilia contas com o extrato e puxa relatórios de lucro e perda e de fluxo de caixa.\n\nPara ativar: Plugins > buscar QuickBooks > Intuit QuickBooks > Adicionar. Você escolhe quando o Claude pergunta antes de mudar algo (algumas configurações deixam ele agir sem perguntar). A página oficial diz que está disponível em todos os planos nos Estados Unidos, na web e no desktop; não há anúncio para o Brasil. O conector antigo sai do diretório em 22/12/2026 e para de funcionar em janeiro de 2027.\n\nFonte: claude.com/changelog e claude.com/connectors, consultados em 10/12/2026.\n\nSe quiser ajuda para usar IA no seu negócio, me conta o seu ramo aqui. ✍️"
+  },
+  "carrossel-188": {
+    "palavras": [
+      "DUET"
+    ],
+    "respostas": [
+      "{u} Mandei o resumo da notícia no seu direct! 🤖",
+      "{u} Olha o seu direct, te mandei os detalhes da notícia do Claude Duet. 📩"
+    ],
+    "direct": "Oi! Aqui é da NEX.IA 👋 Resumo da notícia:\n\nEm 10/12/2026, a Anthropic tirou o Claude Duet da prévia de pesquisa e acabou a lista de espera. Ele é um agente que confere ferramentas conectadas, como e-mail e agenda, e assume tarefas sem esperar um pedido. Funciona no app do iOS e do Android e no claude.ai.\n\nPlanos: Pro, Max, Ultra e Team, com os mesmos limites de uso do Claude. A Anthropic fala em mais de 150 países; fica de fora, por ora, quem paga no Espaço Econômico Europeu, no Reino Unido e na Suíça.\n\nEle confirma com você antes de ações importantes, como enviar um e-mail ou fazer uma compra, e não negocia ações nem move dinheiro entre contas, nem com aprovação. Em tarefas agendadas pode agir sem perguntar.\n\nFonte: claude.com/changelog e claude.com/resources/articles/claude-duet, consultados em 11/12/2026.\n\nSe quiser ajuda para usar IA no seu negócio, me conta o seu ramo aqui. ✍️"
   }
 }
