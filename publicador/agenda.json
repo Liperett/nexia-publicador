@@ -866,7 +866,17 @@
       "id": "carrossel-147",
       "quando": "2026-12-11 06:00",
       "tema": "SÉRIE Claude em 60 segundos #29: Descreva um processo em passo a passo",
-      "status": "pendente"
+      "status": "publicado",
+      "instagram": {
+        "id": "18017182700966409",
+        "link": "https://www.instagram.com/p/DgzW_GWDQeH/",
+        "em": "2026-12-11 06:01"
+      },
+      "facebook": {
+        "id": "1522281487990574_1809696997627153",
+        "link": "https://www.facebook.com/1522281487990574_1809696997627153",
+        "em": "2026-12-11 06:01"
+      }
     },
     {
       "id": "carrossel-168",
