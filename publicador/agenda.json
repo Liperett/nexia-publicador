@@ -882,7 +882,17 @@
       "id": "carrossel-168",
       "quando": "2026-12-11 19:00",
       "tema": "VENDA: IA para dados e documentos",
-      "status": "pendente"
+      "status": "publicado",
+      "instagram": {
+        "id": "18173534680473138",
+        "link": "https://www.instagram.com/p/Dg0wOTODPmi/",
+        "em": "2026-12-11 19:01"
+      },
+      "facebook": {
+        "id": "1522281487990574_1810439157552937",
+        "link": "https://www.facebook.com/1522281487990574_1810439157552937",
+        "em": "2026-12-11 19:01"
+      }
     },
     {
       "id": "carrossel-148",
