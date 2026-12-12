@@ -1465,5 +1465,15 @@
       "{u} Olha o seu direct, te mandei os detalhes da notícia do Claude Duet. 📩"
     ],
     "direct": "Oi! Aqui é da NEX.IA 👋 Resumo da notícia:\n\nEm 10/12/2026, a Anthropic tirou o Claude Duet da prévia de pesquisa e acabou a lista de espera. Ele é um agente que confere ferramentas conectadas, como e-mail e agenda, e assume tarefas sem esperar um pedido. Funciona no app do iOS e do Android e no claude.ai.\n\nPlanos: Pro, Max, Ultra e Team, com os mesmos limites de uso do Claude. A Anthropic fala em mais de 150 países; fica de fora, por ora, quem paga no Espaço Econômico Europeu, no Reino Unido e na Suíça.\n\nEle confirma com você antes de ações importantes, como enviar um e-mail ou fazer uma compra, e não negocia ações nem move dinheiro entre contas, nem com aprovação. Em tarefas agendadas pode agir sem perguntar.\n\nFonte: claude.com/changelog e claude.com/resources/articles/claude-duet, consultados em 11/12/2026.\n\nSe quiser ajuda para usar IA no seu negócio, me conta o seu ramo aqui. ✍️"
+  },
+  "carrossel-189": {
+    "palavras": [
+      "MINIS"
+    ],
+    "respostas": [
+      "{u} Mandei o resumo da notícia no seu direct! 🤖",
+      "{u} Olha o seu direct, te mandei os detalhes da notícia do Gemini agent e dos minis. 📩"
+    ],
+    "direct": "Oi! Aqui é da NEX.IA 👋 Resumo da notícia:\n\nEm 09/12/2026, o Google apresentou o Gemini agent no Workspace: você dá um objetivo e ele conclui tarefas de vários passos entre Gmail, Chat, Docs, Sheets, Slides e Drive. Também chegam os minis, agentes para uma função, papel ou projeto; os de equipe saem primeiro, em prévia, e começam sem acesso aos seus dados privados.\n\nA liberação é gradual desde 09/12, começando por novos clientes Business Standard e Business Plus; no Business Starter, só o agente avulso na web e no celular. Clientes atuais recebem nas próximas semanas. Ficam de fora Enterprise Starter, Workspace for Education e contas pessoais do Google One. O agente pede sua aprovação antes de ações externas, como enviar e-mail ou convite. O artigo não informa preço nem países.\n\nFonte: workspace.google.com (Google Workspace Blog), consultado em 12/12/2026.\n\nSe quiser ajuda para usar IA no seu negócio, me conta o seu ramo aqui. ✍️"
   }
 }
