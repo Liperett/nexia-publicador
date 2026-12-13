@@ -1216,7 +1216,17 @@
       "id": "carrossel-190",
       "quando": "2026-12-13 08:12",
       "tema": "NOTÍCIA: a OpenAI lança o GPT-6.3 Astra no ChatGPT, com análise de vídeo e áudio e 3x mais uso (OpenAI, 11/12)",
-      "status": "pendente"
+      "status": "publicado",
+      "instagram": {
+        "id": "18115534295240040",
+        "link": "https://www.instagram.com/p/Dg4wV_gFHjA/",
+        "em": "2026-12-13 08:19"
+      },
+      "facebook": {
+        "id": "1522281487990574_1812342147362638",
+        "link": "https://www.facebook.com/1522281487990574_1812342147362638",
+        "em": "2026-12-13 08:19"
+      }
     }
   ]
 }
