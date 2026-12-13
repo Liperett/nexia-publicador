@@ -946,7 +946,17 @@
       "id": "carrossel-170",
       "quando": "2026-12-13 19:00",
       "tema": "VENDA: acesso vitalício e sem mensalidade",
-      "status": "pendente"
+      "status": "publicado",
+      "instagram": {
+        "id": "18020772599969580",
+        "link": "https://www.instagram.com/p/Dg55zwhmjCx/",
+        "em": "2026-12-13 19:01"
+      },
+      "facebook": {
+        "id": "1522281487990574_1812968587299994",
+        "link": "https://www.facebook.com/1522281487990574_1812968587299994",
+        "em": "2026-12-13 19:01"
+      }
     },
     {
       "id": "carrossel-150",
