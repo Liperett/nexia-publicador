@@ -1485,5 +1485,15 @@
       "{u} Olha o seu direct, te mandei os detalhes da notícia do GPT-6.3 Astra. 📩"
     ],
     "direct": "Oi! Aqui é da NEX.IA 👋 Resumo da notícia:\n\nEm 11/12/2026, a OpenAI começou a liberar o GPT-6.3 Astra no ChatGPT e no Codex. Ele melhora programação, design visual e análise, e processa áudio e vídeo diretamente, para contas elegíveis.\n\nOs planos Plus, Pro e Business ganham 3x mais uso que no GPT-6.2 Astra. O acesso chega em etapas para Plus, Pro, Business, Enterprise e Edu. Na API (gpt-6.3-astra) o preço não mudou: US$ 8 por milhão de tokens de entrada e US$ 40 por milhão de saída, e ela ficou 25% mais rápida. Conversas antigas podem seguir no modelo anterior, e vídeo e áudio dependem do plano e do workspace.\n\nFonte: openai.com e help.openai.com (notas de versão do ChatGPT), consultados em 13/12/2026.\n\nSe quiser ajuda para usar IA no seu negócio, me conta o seu ramo aqui. ✍️"
+  },
+  "carrossel-191": {
+    "palavras": [
+      "EXPLORE"
+    ],
+    "respostas": [
+      "{u} Mandei o resumo da notícia no seu direct! 🤖",
+      "{u} Olha o seu direct, te mandei os detalhes da notícia do Claude Explore. 📩"
+    ],
+    "direct": "Oi! Aqui é da NEX.IA 👋 Resumo da notícia:\n\nEm 09/12/2026, a Anthropic lançou, em beta, o Explore (claude.ai/explore), uma página para achar artefatos que os colegas compartilharam, como painéis, calculadoras e modelos, e criar a sua própria cópia privada para editar. Funciona na web e no desktop.\n\nNo plano Team, a página da empresa vem ligada por padrão; no Enterprise, fica desligada até o dono ativar. Você só vê artefatos aos quais já tinha acesso, e o Explore não torna nada público. A página pública não está disponível na União Europeia nem no Reino Unido, e organizações Enterprise prontas para HIPAA ainda não podem usar.\n\nA Anthropic avisa que não verificou o que cada artefato faz: veja o que ele acessa antes de conectar suas contas.\n\nFonte: claude.com/blog/explore-artifacts e support.claude.com, consultados em 14/12/2026.\n\nSe quiser ajuda para usar IA no seu negócio, me conta o seu ramo aqui. ✍️"
   }
 }
