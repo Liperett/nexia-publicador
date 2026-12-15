@@ -1288,7 +1288,17 @@
       "id": "carrossel-192",
       "quando": "2026-12-15 08:13",
       "tema": "NOTÍCIA: o Claude passa a criar widgets personalizados para a tela inicial do celular, em beta (Anthropic, 14/12)",
-      "status": "pendente"
+      "status": "publicado",
+      "instagram": {
+        "id": "18115800101582207",
+        "link": "https://www.instagram.com/p/Dg96CQVDtyC/",
+        "em": "2026-12-15 08:20"
+      },
+      "facebook": {
+        "id": "1522281487990574_1814781067118746",
+        "link": "https://www.facebook.com/1522281487990574_1814781067118746",
+        "em": "2026-12-15 08:20"
+      }
     }
   ]
 }
