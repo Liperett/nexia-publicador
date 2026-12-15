@@ -1495,5 +1495,15 @@
       "{u} Olha o seu direct, te mandei os detalhes da notícia do Claude Explore. 📩"
     ],
     "direct": "Oi! Aqui é da NEX.IA 👋 Resumo da notícia:\n\nEm 09/12/2026, a Anthropic lançou, em beta, o Explore (claude.ai/explore), uma página para achar artefatos que os colegas compartilharam, como painéis, calculadoras e modelos, e criar a sua própria cópia privada para editar. Funciona na web e no desktop.\n\nNo plano Team, a página da empresa vem ligada por padrão; no Enterprise, fica desligada até o dono ativar. Você só vê artefatos aos quais já tinha acesso, e o Explore não torna nada público. A página pública não está disponível na União Europeia nem no Reino Unido, e organizações Enterprise prontas para HIPAA ainda não podem usar.\n\nA Anthropic avisa que não verificou o que cada artefato faz: veja o que ele acessa antes de conectar suas contas.\n\nFonte: claude.com/blog/explore-artifacts e support.claude.com, consultados em 14/12/2026.\n\nSe quiser ajuda para usar IA no seu negócio, me conta o seu ramo aqui. ✍️"
+  },
+  "carrossel-192": {
+    "palavras": [
+      "WIDGET"
+    ],
+    "respostas": [
+      "{u} Mandei o resumo da notícia no seu direct! 🤖",
+      "{u} Olha o seu direct, te mandei os detalhes da notícia dos widgets do Claude. 📩"
+    ],
+    "direct": "Oi! Aqui é da NEX.IA 👋 Resumo da notícia:\n\nEm 14/12/2026, a Anthropic liberou, em beta, os widgets da tela inicial no app do Claude: você pede ao Claude, em uma conversa, e ele cria um widget personalizado para o seu celular.\n\nFunciona nos planos Pro, Max e Ultra, no iPhone e iPad (iOS 26.4 ou mais novo) e no Android (12 ou mais novo). Depois que você autoriza o acesso, o widget pode usar um conector ou sites para consultar o Claude, mesmo com o app fechado. Cada pedido de widget conta nos limites de uso do plano; com créditos ativados, eles são usados quando o limite acaba.\n\nFonte: claude.com/changelog/home-screen-widgets-from-claude, consultada em 15/12/2026.\n\nSe quiser ajuda para usar IA no seu negócio, me conta o seu ramo aqui. ✍️"
   }
 }
