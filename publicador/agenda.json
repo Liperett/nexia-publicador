@@ -1042,7 +1042,17 @@
       "id": "carrossel-173",
       "quando": "2026-12-16 19:00",
       "tema": "VENDA: kit grátis de 10 pedidos",
-      "status": "pendente"
+      "status": "publicado",
+      "instagram": {
+        "id": "18120596807121722",
+        "link": "https://www.instagram.com/p/DhBoMGlmjYa/",
+        "em": "2026-12-16 19:01"
+      },
+      "facebook": {
+        "id": "1522281487990574_1816619676934885",
+        "link": "https://www.facebook.com/1522281487990574_1816619676934885",
+        "em": "2026-12-16 19:01"
+      }
     },
     {
       "id": "carrossel-153",
