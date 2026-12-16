@@ -1505,5 +1505,15 @@
       "{u} Olha o seu direct, te mandei os detalhes da notícia dos widgets do Claude. 📩"
     ],
     "direct": "Oi! Aqui é da NEX.IA 👋 Resumo da notícia:\n\nEm 14/12/2026, a Anthropic liberou, em beta, os widgets da tela inicial no app do Claude: você pede ao Claude, em uma conversa, e ele cria um widget personalizado para o seu celular.\n\nFunciona nos planos Pro, Max e Ultra, no iPhone e iPad (iOS 26.4 ou mais novo) e no Android (12 ou mais novo). Depois que você autoriza o acesso, o widget pode usar um conector ou sites para consultar o Claude, mesmo com o app fechado. Cada pedido de widget conta nos limites de uso do plano; com créditos ativados, eles são usados quando o limite acaba.\n\nFonte: claude.com/changelog/home-screen-widgets-from-claude, consultada em 15/12/2026.\n\nSe quiser ajuda para usar IA no seu negócio, me conta o seu ramo aqui. ✍️"
+  },
+  "carrossel-193": {
+    "palavras": [
+      "SKYDIVE"
+    ],
+    "respostas": [
+      "{u} Mandei o resumo da notícia no seu direct! 🤖",
+      "{u} Olha o seu direct, te mandei os detalhes da notícia do Skydive no ChatGPT. 📩"
+    ],
+    "direct": "Oi! Aqui é da NEX.IA 👋 Resumo da notícia:\n\nEm 14/12/2026, a OpenAI apresentou o Skydive, recurso do app do ChatGPT para Mac: você pede por voz ou texto e ele guia você ou faz a tarefa em um aplicativo do computador. A OpenAI diz que é mais de 10 vezes mais rápido que o uso de computador anterior (número da própria empresa).\n\nEstá liberado para ChatGPT Pro fora do EEE, Reino Unido e Suíça e para Business com assento Premium em qualquer lugar; precisa de macOS 26 ou mais novo. Não vale para Plus nem Business Standard, e o Windows ainda não tem data. Precisa das permissões de gravação de tela e acessibilidade; a OpenAI diz que não guarda vídeo nem áudio e não treina com esses dados. Você pode interromper a qualquer hora, e o uso conta nos limites do plano.\n\nFonte: openai.com/index/meet-skydive e help.openai.com, consultadas em 16/12/2026.\n\nSe quiser ajuda para usar IA no seu negócio, me conta o seu ramo aqui. ✍️"
   }
 }
