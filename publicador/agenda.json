@@ -1026,7 +1026,17 @@
       "id": "carrossel-152",
       "quando": "2026-12-16 06:00",
       "tema": "SÉRIE Claude em 60 segundos #34: Descubra os temas dos comentários dos clientes",
-      "status": "pendente"
+      "status": "publicado",
+      "instagram": {
+        "id": "18106356644430832",
+        "link": "https://www.instagram.com/p/DhAO7cij5pE/",
+        "em": "2026-12-16 06:01"
+      },
+      "facebook": {
+        "id": "1522281487990574_1815862057010647",
+        "link": "https://www.facebook.com/1522281487990574_1815862057010647",
+        "em": "2026-12-16 06:01"
+      }
     },
     {
       "id": "carrossel-173",
