@@ -1324,7 +1324,17 @@
       "id": "carrossel-193",
       "quando": "2026-12-16 08:07",
       "tema": "NOTÍCIA: a OpenAI lança o Skydive, que deixa o ChatGPT operar o Mac por voz ou texto (OpenAI, 14/12)",
-      "status": "pendente"
+      "status": "publicado",
+      "instagram": {
+        "id": "18397994830233627",
+        "link": "https://www.instagram.com/p/DhAeI8VDqku/",
+        "em": "2026-12-16 08:14"
+      },
+      "facebook": {
+        "id": "1522281487990574_1815996270330559",
+        "link": "https://www.facebook.com/1522281487990574_1815996270330559",
+        "em": "2026-12-16 08:14"
+      }
     }
   ]
 }
