@@ -1074,7 +1074,17 @@
       "id": "carrossel-174",
       "quando": "2026-12-17 19:00",
       "tema": "VENDA: relato real do aluno Thiago Ramos",
-      "status": "pendente"
+      "status": "publicado",
+      "instagram": {
+        "id": "18397157728225038",
+        "link": "https://www.instagram.com/p/DhEM-LsDQi3/",
+        "em": "2026-12-17 19:01"
+      },
+      "facebook": {
+        "id": "1522281487990574_1817808486816004",
+        "link": "https://www.facebook.com/1522281487990574_1817808486816004",
+        "em": "2026-12-17 19:01"
+      }
     },
     {
       "id": "carrossel-154",
