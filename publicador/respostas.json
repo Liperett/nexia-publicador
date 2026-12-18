@@ -1525,5 +1525,15 @@
       "{u} Olha o seu direct, te mandei os detalhes da notícia do ChatGPT. 📩"
     ],
     "direct": "Oi! Aqui é da NEX.IA 👋 Resumo da notícia:\n\nEm 14/12/2026, a OpenAI começou a juntar as abas Chat e Work do ChatGPT. A conversa começa no modo Instant e pode passar sozinha para um raciocínio mais forte, ou sugerir a troca para você aceitar. Com raciocínio médio ou maior, o ChatGPT cria e edita arquivos na nuvem e usa o navegador embutido.\n\nChatGPT e Codex passam a dividir uma única cota de uso no Pro, no Business e em contas Plus com uso compartilhado. Resposta em texto no Instant não usa a cota; passo de raciocínio maior, como criar slides, usa. Já está no Pro e no Business elegível; no Plus chega aos poucos; no Enterprise é beta por opção do dono. Para desligar a troca automática: Configurações > Geral > Higher Intelligence, se a opção existir.\n\nFonte: help.openai.com (notas de versão do ChatGPT e \"ChatGPT Work and Codex\"), consultadas em 17/12/2026.\n\nSe quiser ajuda para usar IA no seu negócio, me conta o seu ramo aqui. ✍️"
+  },
+  "carrossel-195": {
+    "palavras": [
+      "VOZ"
+    ],
+    "respostas": [
+      "{u} Mandei o resumo da notícia no seu direct! 🤖",
+      "{u} Olha o seu direct, te mandei os detalhes da notícia do Claude. 📩"
+    ],
+    "direct": "Oi! Aqui é da NEX.IA 👋 Resumo da notícia:\n\nEm 17/12/2026, a Anthropic lançou o Quick Write (beta) no Claude Desktop: você clica onde quer escrever, segura um atalho (Ctrl direito no Windows/Linux, Command direito no Mac) e fala, e o texto aparece no cursor. Com a opção ligada, o Claude arruma o ditado antes de digitar.\n\nO ditado agora tem 60 idiomas (eram 23) e o modo de voz 50 (eram 15); fora do inglês, ainda em beta. Quick Write está nos planos Free, Pro, Max e Ultra, em Mac, Windows e Linux (X11), e ainda não no Team e no Enterprise. O áudio não é guardado, não tira prints e não funciona em terminais nem em campos de senha; os pedidos contam no limite do plano.\n\nFonte: claude.com/resources/articles/talk-instead-of-type e support.claude.com, consultadas em 18/12/2026.\n\nSe quiser ajuda para usar IA no seu negócio, me conta o seu ramo aqui. ✍️"
   }
 }
