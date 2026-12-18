@@ -1106,7 +1106,17 @@
       "id": "carrossel-175",
       "quando": "2026-12-18 19:00",
       "tema": "VENDA: relato real do aluno Fabiano Oliveira",
-      "status": "pendente"
+      "status": "publicado",
+      "instagram": {
+        "id": "17959975215325483",
+        "link": "https://www.instagram.com/p/DhGxzeGDTvX/",
+        "em": "2026-12-18 19:01"
+      },
+      "facebook": {
+        "id": "1522281487990574_1818997953363724",
+        "link": "https://www.facebook.com/1522281487990574_1818997953363724",
+        "em": "2026-12-18 19:01"
+      }
     },
     {
       "id": "carrossel-155",
