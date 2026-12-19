@@ -1138,7 +1138,17 @@
       "id": "carrossel-176",
       "quando": "2026-12-19 19:00",
       "tema": "VENDA: para quem é e para quem não é",
-      "status": "pendente"
+      "status": "publicado",
+      "instagram": {
+        "id": "18124214020975313",
+        "link": "https://www.instagram.com/p/DhJWl6Yj6zP/",
+        "em": "2026-12-19 19:01"
+      },
+      "facebook": {
+        "id": "1522281487990574_1820165209913665",
+        "link": "https://www.facebook.com/1522281487990574_1820165209913665",
+        "em": "2026-12-19 19:01"
+      }
     },
     {
       "id": "carrossel-156",
