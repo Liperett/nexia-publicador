@@ -1170,7 +1170,17 @@
       "id": "carrossel-177",
       "quando": "2026-12-20 19:00",
       "tema": "VENDA: como é a área do aluno",
-      "status": "pendente"
+      "status": "publicado",
+      "instagram": {
+        "id": "17997487533069492",
+        "link": "https://www.instagram.com/p/DhL7Y9EAD_j/",
+        "em": "2026-12-20 19:01"
+      },
+      "facebook": {
+        "id": "1522281487990574_1821276293135890",
+        "link": "https://www.facebook.com/1522281487990574_1821276293135890",
+        "em": "2026-12-20 19:01"
+      }
     },
     {
       "id": "carrossel-157",
