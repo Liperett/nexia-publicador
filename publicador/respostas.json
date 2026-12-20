@@ -1545,5 +1545,16 @@
       "{u} Olha o seu direct, te mandei os detalhes da notícia do Claude. 📩"
     ],
     "direct": "Oi! Aqui é da NEX.IA 👋 Resumo da notícia:\n\nEm 17/12/2026, a Anthropic lançou a tradução ao vivo (beta) no app Claude: duas pessoas que falam idiomas diferentes dividem um celular e o Claude traduz em voz alta para as duas. Funciona nos mesmos 50 idiomas do modo de voz (eram 15); fora do inglês, ainda em beta.\n\nEstá nos planos Pro, Max e Ultra, no Claude para iPhone e Android. Antes de começar, avise a outra pessoa de que uma IA está traduzindo. A conversa fica salva como texto no seu chat, o áudio é apagado depois de virar texto, e a tradução conta no limite de uso do plano. O Claude pode errar: não use em situação médica, jurídica ou de emergência.\n\nFonte: claude.com/changelog e support.claude.com, consultadas em 19/12/2026.\n\nSe quiser ajuda para usar IA no seu negócio, me conta o seu ramo aqui. ✍️"
+  },
+  "carrossel-197": {
+    "palavras": [
+      "CÂMERA",
+      "CAMERA"
+    ],
+    "respostas": [
+      "{u} Mandei o resumo da notícia no seu direct! 🤖",
+      "{u} Olha o seu direct, te mandei os detalhes da notícia do ChatGPT. 📩"
+    ],
+    "direct": "Oi! Aqui é da NEX.IA 👋 Resumo da notícia:\n\nEm 18/12/2026, a OpenAI lançou o GPT-Live-1.2, novo modelo do ChatGPT Voice: você aponta a câmera ou compartilha a tela do celular e o ChatGPT responde falando, ao mesmo tempo em que vê.\n\nVídeo ao vivo e compartilhamento de tela estão nos apps de iPhone e Android, nos planos Plus e Pro (no Business e no Enterprise, depende das permissões do workspace). Free e Go ficam só com áudio. São 15 vozes novas, somando 41 em 11 idiomas. Ligar o vídeo não gasta o limite mais rápido em Plus, Pro e Business, e a câmera só fica ativa quando você liga o vídeo.\n\nA própria OpenAI avisa que o modelo pode errar com movimento rápido, texto pequeno ou passos que você não concluiu.\n\nFonte: openai.com e help.openai.com, consultadas em 20/12/2026.\n\nSe quiser ajuda para usar IA no seu negócio, me conta o seu ramo aqui. ✍️"
   }
 }
