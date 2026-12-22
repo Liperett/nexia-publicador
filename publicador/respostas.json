@@ -1567,5 +1567,15 @@
       "{u} Olha o seu direct, te mandei os detalhes da notícia do Google Vids. 📩"
     ],
     "direct": "Oi! Aqui é da NEX.IA 👋 Resumo da notícia:\n\nEm 17/12/2026, o Google detalhou mais controle ao transformar um Google Doc ou PDF em vídeo no Google Vids (liberação gradual desde 10/12).\n\nVocê escolhe o tipo (resumo, apresentação/pitch ou passo a passo) ou usa o texto do documento como roteiro, a duração (30 segundos, 1 minuto ou 2 a 3 minutos) e o estilo visual, com estilos prontos ou uma imagem de referência sua. O Vids puxa do documento as imagens que combinam. Cada seção vira uma cena, e dá para editar o texto e escolher a voz da IA antes de criar.\n\nRecebem os planos Workspace Business Starter, Standard e Plus, Enterprise, Education Plus, Google AI Plus, Pro e Ultra e ONGs. Não há controle do administrador nem opção de desligar; pode levar até 15 dias para aparecer.\n\nConfira se o vídeo representa bem o seu documento antes de publicar.\n\nFonte: workspaceupdates.googleblog.com e support.google.com, consultadas em 21/12/2026.\n\nSe quiser ajuda para usar IA no seu negócio, me conta o seu ramo aqui. ✍️"
+  },
+  "carrossel-199": {
+    "palavras": [
+      "CLAUDE"
+    ],
+    "respostas": [
+      "{u} Mandei o resumo da notícia no seu direct! 🤖",
+      "{u} Olha o seu direct, te mandei os detalhes dos novos modelos do Claude. 📩"
+    ],
+    "direct": "Oi! Aqui é da NEX.IA 👋 Resumo da notícia:\n\nEm 21/12/2026, a Anthropic lançou o Claude Opus 5.6 e o Claude Sonnet 5.6. Os dois estão em todos os planos pagos do Claude, e o Sonnet 5.6 passa a ser o modelo padrão do plano grátis.\n\nLimites de uso dobrados nos planos Pro, Max, Ultra, Team e Enterprise por assento, de 21/12 até 3/01 (16h, horário do Pacífico). Contas criadas antes de 21/12 recebem automaticamente; valem os termos da Anthropic.\n\nSegundo a Anthropic, o Opus 5.6 lê as fontes com mais atenção e confere o próprio trabalho, e o Sonnet 5.6 é mais confiável em tarefas em volume. Na API, os preços seguem os dos modelos anteriores.\n\nAtenção: a Anthropic diz que as proteções são conservadoras e podem bloquear trabalho legítimo; pedidos bloqueados voltam para um modelo anterior.\n\nFonte: anthropic.com e claude.com/changelog, consultadas em 22/12/2026.\n\nSe quiser ajuda para usar IA no seu negócio, me conta o seu ramo aqui. ✍️"
   }
 }
