@@ -1234,7 +1234,17 @@
       "id": "carrossel-179",
       "quando": "2026-12-22 19:00",
       "tema": "VENDA: modelos prontos para usar",
-      "status": "pendente"
+      "status": "publicado",
+      "instagram": {
+        "id": "17953757682369399",
+        "link": "https://www.instagram.com/p/DhRE_FzCaJG/",
+        "em": "2026-12-22 19:01"
+      },
+      "facebook": {
+        "id": "1522281487990574_1823667462896773",
+        "link": "https://www.facebook.com/1522281487990574_1823667462896773",
+        "em": "2026-12-22 19:01"
+      }
     },
     {
       "id": "carrossel-159",
