@@ -1576,7 +1576,17 @@
       "id": "carrossel-200",
       "quando": "2026-12-23 08:07",
       "tema": "NOTÍCIA: o Google lança o Gemini Helium, modelo mais rápido e eficiente, no app do Gemini e em Docs, Sheets e Slides (Google, 18/12)",
-      "status": "pendente"
+      "status": "publicado",
+      "instagram": {
+        "id": "17924279418496905",
+        "link": "https://www.instagram.com/p/DhSf001j2o4/",
+        "em": "2026-12-23 08:15"
+      },
+      "facebook": {
+        "id": "1522281487990574_1824334679496718",
+        "link": "https://www.facebook.com/1522281487990574_1824334679496718",
+        "em": "2026-12-23 08:15"
+      }
     }
   ]
 }
