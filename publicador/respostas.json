@@ -1587,5 +1587,15 @@
       "{u} Olha o seu direct, te mandei os detalhes do Gemini Helium. 📩"
     ],
     "direct": "Oi! Aqui é da NEX.IA 👋 Resumo da notícia:\n\nEm 18/12/2026, o Google apresentou o Gemini Helium, modelo feito para trabalho em grande volume e tarefas do dia a dia. Segundo o Google, é mais rápido e eficiente que o Gemini Hydrogen: no ajuste padrão de raciocínio, iguala a nota de inteligência dele usando mais de 40% menos tokens de saída.\n\nJá está no app do Gemini (contas gratuitas recebem por seleção automática de modelo quando ele for o melhor para o pedido). Em recursos do Docs, Sheets, Slides e Apps Script, a liberação gradual começou em 18/12 e pode levar mais de 15 dias para aparecer.\n\nAtenção: liberação limitada a países e idiomas compatíveis, e o administrador controla o acesso nas configurações do Gemini no Admin console do Workspace.\n\nFonte: blog.google e workspaceupdates.googleblog.com, consultadas em 23/12/2026.\n\nSe quiser ajuda para usar IA no seu negócio, me conta o seu ramo aqui. ✍️"
+  },
+  "carrossel-201": {
+    "palavras": [
+      "PROJETOS"
+    ],
+    "respostas": [
+      "{u} Mandei o resumo da notícia no seu direct! 🤖",
+      "{u} Olha o seu direct, te mandei os detalhes sobre os projetos do Claude. 📩"
+    ],
+    "direct": "Oi! Aqui é da NEX.IA 👋 Resumo da notícia:\n\nEm 22/12/2026, a Anthropic anunciou que o Claude de um projeto pode mandar mensagem para o Claude de outro projeto seu, para passar uma decisão, tirar uma dúvida ou entregar um trabalho. Está em beta nos planos Pro, Max e Ultra e pode mudar durante o beta.\n\nNa primeira mensagem, o Claude mostra o texto e pergunta: Permitir uma vez, Sempre permitir ou Negar. A resposta do outro projeto aparece na conversa de onde você enviou. Para desligar, vá em Configurações do projeto > Geral; isso também apaga os \"Sempre permitir\".\n\nFonte: Anthropic (claude.com/changelog e code.claude.com/docs), 22/12/2026."
   }
 }
