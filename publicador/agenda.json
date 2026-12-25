@@ -1634,7 +1634,17 @@
       "id": "carrossel-301",
       "quando": "2026-12-25 06:00",
       "tema": "SÉRIE Claude em 60 segundos #42: Avise o recesso sem perder cliente",
-      "status": "pendente"
+      "status": "publicado",
+      "instagram": {
+        "id": "18509331322105914",
+        "link": "https://www.instagram.com/p/DhXtPTplX-n/",
+        "em": "2026-12-25 08:48"
+      },
+      "facebook": {
+        "id": "1522281487990574_1827009645895888",
+        "link": "https://www.facebook.com/1522281487990574_1827009645895888",
+        "em": "2026-12-25 08:48"
+      }
     }
   ]
 }
