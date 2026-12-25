@@ -1597,5 +1597,15 @@
       "{u} Olha o seu direct, te mandei os detalhes sobre os projetos do Claude. 📩"
     ],
     "direct": "Oi! Aqui é da NEX.IA 👋 Resumo da notícia:\n\nEm 22/12/2026, a Anthropic anunciou que o Claude de um projeto pode mandar mensagem para o Claude de outro projeto seu, para passar uma decisão, tirar uma dúvida ou entregar um trabalho. Está em beta nos planos Pro, Max e Ultra e pode mudar durante o beta.\n\nNa primeira mensagem, o Claude mostra o texto e pergunta: Permitir uma vez, Sempre permitir ou Negar. A resposta do outro projeto aparece na conversa de onde você enviou. Para desligar, vá em Configurações do projeto > Geral; isso também apaga os \"Sempre permitir\".\n\nFonte: Anthropic (claude.com/changelog e code.claude.com/docs), 22/12/2026."
+  },
+  "carrossel-202": {
+    "palavras": [
+      "REUNIÃO"
+    ],
+    "respostas": [
+      "{u} Mandei o resumo da notícia no seu direct! 🤖",
+      "{u} Olha o seu direct, te mandei os detalhes sobre as reuniões no ChatGPT. 📩"
+    ],
+    "direct": "Oi! Aqui é da NEX.IA 👋 Resumo da notícia:\n\nEm 22/12/2026, a OpenAI anunciou que o ChatGPT pode acompanhar uma reunião, gerar notas e itens de ação e guardar tudo no ChatGPT Space. Vale para o app de computador no macOS, em beta para usuários Pro e Business (no Business, o administrador precisa ativar o ChatGPT Space e o plugin Meetings).\n\nEle usa o microfone e o áudio do Mac e não entra na chamada como participante. As notas param ao fechar o notebook, após muito tempo sem áudio ou em 4 horas. Páginas são privadas por padrão e o áudio é apagado depois que as notas ficam prontas.\n\nAtenção: a OpenAI diz que você deve avisar os participantes e obter o consentimento de todos antes de começar.\n\nFonte: OpenAI (help.openai.com), consultada em 25/12/2026."
   }
 }
