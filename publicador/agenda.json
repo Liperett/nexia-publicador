@@ -1650,7 +1650,17 @@
       "id": "carrossel-316",
       "quando": "2026-12-25 19:00",
       "tema": "VENDA: 13 módulos e 88 aulas curtas",
-      "status": "pendente"
+      "status": "publicado",
+      "instagram": {
+        "id": "17918645706481453",
+        "link": "https://www.instagram.com/p/DhYzZTYjWtc/",
+        "em": "2026-12-25 19:01"
+      },
+      "facebook": {
+        "id": "1522281487990574_1827756299154556",
+        "link": "https://www.facebook.com/1522281487990574_1827756299154556",
+        "em": "2026-12-25 19:01"
+      }
     },
     {
       "id": "carrossel-302",
