@@ -1645,6 +1645,180 @@
         "link": "https://www.facebook.com/1522281487990574_1827009645895888",
         "em": "2026-12-25 08:48"
       }
+    },
+    {
+      "id": "carrossel-316",
+      "quando": "2026-12-25 19:00",
+      "tema": "VENDA: 13 módulos e 88 aulas curtas",
+      "status": "pendente"
+    },
+    {
+      "id": "carrossel-302",
+      "quando": "2026-12-26 06:00",
+      "tema": "SÉRIE Claude em 60 segundos #43: Faça o balanço do seu ano",
+      "status": "pendente"
+    },
+    {
+      "id": "carrossel-317",
+      "quando": "2026-12-26 19:00",
+      "tema": "VENDA: 12 agentes prontos para baixar",
+      "status": "pendente"
+    },
+    {
+      "id": "carrossel-304",
+      "quando": "2026-12-27 06:00",
+      "tema": "SÉRIE Claude em 60 segundos #45: Chame de volta o cliente que sumiu",
+      "status": "pendente"
+    },
+    {
+      "id": "carrossel-319",
+      "quando": "2026-12-27 19:00",
+      "tema": "VENDA: módulo 12: redes sociais no piloto automático",
+      "status": "pendente"
+    },
+    {
+      "id": "carrossel-305",
+      "quando": "2026-12-28 06:00",
+      "tema": "SÉRIE Claude em 60 segundos #46: Responda uma avaliação ruim",
+      "status": "pendente"
+    },
+    {
+      "id": "carrossel-320",
+      "quando": "2026-12-28 19:00",
+      "tema": "VENDA: precisa pagar o Claude?",
+      "status": "pendente"
+    },
+    {
+      "id": "carrossel-306",
+      "quando": "2026-12-29 06:00",
+      "tema": "SÉRIE Claude em 60 segundos #47: Explique um aumento de preço",
+      "status": "pendente"
+    },
+    {
+      "id": "carrossel-321",
+      "quando": "2026-12-29 19:00",
+      "tema": "VENDA: módulo 10: Claude Code, ferramentas sob medida",
+      "status": "pendente"
+    },
+    {
+      "id": "carrossel-307",
+      "quando": "2026-12-30 06:00",
+      "tema": "SÉRIE Claude em 60 segundos #48: Peça para o Claude discordar de você",
+      "status": "pendente"
+    },
+    {
+      "id": "carrossel-322",
+      "quando": "2026-12-30 19:00",
+      "tema": "VENDA: módulo 8: entenda seus números",
+      "status": "pendente"
+    },
+    {
+      "id": "carrossel-308",
+      "quando": "2026-12-31 06:00",
+      "tema": "SÉRIE Claude em 60 segundos #49: Transforme um texto em vários conteúdos",
+      "status": "pendente"
+    },
+    {
+      "id": "carrossel-323",
+      "quando": "2026-12-31 19:00",
+      "tema": "VENDA: 100 pedidos prontos por segmento",
+      "status": "pendente"
+    },
+    {
+      "id": "carrossel-303",
+      "quando": "2027-01-01 06:00",
+      "tema": "SÉRIE Claude em 60 segundos #44: Monte o plano do mês",
+      "status": "pendente"
+    },
+    {
+      "id": "carrossel-318",
+      "quando": "2027-01-01 19:00",
+      "tema": "VENDA: comece o ano com um plano simples",
+      "status": "pendente"
+    },
+    {
+      "id": "carrossel-309",
+      "quando": "2027-01-02 06:00",
+      "tema": "SÉRIE Claude em 60 segundos #50: Prepare o treinamento de um funcionário novo",
+      "status": "pendente"
+    },
+    {
+      "id": "carrossel-324",
+      "quando": "2027-01-02 19:00",
+      "tema": "VENDA: módulo 11: Claude Cowork, assistente no computador",
+      "status": "pendente"
+    },
+    {
+      "id": "carrossel-310",
+      "quando": "2027-01-03 06:00",
+      "tema": "SÉRIE Claude em 60 segundos #51: Escreva um anúncio de vaga",
+      "status": "pendente"
+    },
+    {
+      "id": "carrossel-325",
+      "quando": "2027-01-03 19:00",
+      "tema": "VENDA: receitas por tipo de negócio",
+      "status": "pendente"
+    },
+    {
+      "id": "carrossel-311",
+      "quando": "2027-01-04 06:00",
+      "tema": "SÉRIE Claude em 60 segundos #52: Peça a fórmula da planilha",
+      "status": "pendente"
+    },
+    {
+      "id": "carrossel-326",
+      "quando": "2027-01-04 19:00",
+      "tema": "VENDA: quem ensina usa no próprio negócio",
+      "status": "pendente"
+    },
+    {
+      "id": "carrossel-312",
+      "quando": "2027-01-05 06:00",
+      "tema": "SÉRIE Claude em 60 segundos #53: Arrume a bio do seu perfil",
+      "status": "pendente"
+    },
+    {
+      "id": "carrossel-327",
+      "quando": "2027-01-05 19:00",
+      "tema": "VENDA: bônus: IA para se destacar no trabalho",
+      "status": "pendente"
+    },
+    {
+      "id": "carrossel-313",
+      "quando": "2027-01-06 06:00",
+      "tema": "SÉRIE Claude em 60 segundos #54: Crie uma pesquisa de satisfação",
+      "status": "pendente"
+    },
+    {
+      "id": "carrossel-328",
+      "quando": "2027-01-06 19:00",
+      "tema": "VENDA: bônus: monte um painel do negócio",
+      "status": "pendente"
+    },
+    {
+      "id": "carrossel-314",
+      "quando": "2027-01-07 06:00",
+      "tema": "SÉRIE Claude em 60 segundos #55: Encontre nomes para um produto",
+      "status": "pendente"
+    },
+    {
+      "id": "carrossel-329",
+      "quando": "2027-01-07 19:00",
+      "tema": "VENDA: planilhas e modelos para baixar",
+      "status": "pendente"
+    },
+    {
+      "id": "carrossel-315",
+      "quando": "2027-01-08 06:00",
+      "tema": "SÉRIE Claude em 60 segundos #56: Traduza sem parecer robô",
+      "status": "pendente"
+    },
+    {
+      "id": "carrossel-330",
+      "quando": "2027-01-08 19:00",
+      "tema": "VENDA: por onde começar: escolha um problema",
+      "status": "pendente"
     }
   ]
 }
