@@ -1607,5 +1607,15 @@
       "{u} Olha o seu direct, te mandei os detalhes sobre as reuniões no ChatGPT. 📩"
     ],
     "direct": "Oi! Aqui é da NEX.IA 👋 Resumo da notícia:\n\nEm 22/12/2026, a OpenAI anunciou que o ChatGPT pode acompanhar uma reunião, gerar notas e itens de ação e guardar tudo no ChatGPT Space. Vale para o app de computador no macOS, em beta para usuários Pro e Business (no Business, o administrador precisa ativar o ChatGPT Space e o plugin Meetings).\n\nEle usa o microfone e o áudio do Mac e não entra na chamada como participante. As notas param ao fechar o notebook, após muito tempo sem áudio ou em 4 horas. Páginas são privadas por padrão e o áudio é apagado depois que as notas ficam prontas.\n\nAtenção: a OpenAI diz que você deve avisar os participantes e obter o consentimento de todos antes de começar.\n\nFonte: OpenAI (help.openai.com), consultada em 25/12/2026."
+  },
+  "carrossel-301": {
+    "palavras": [
+      "KIT"
+    ],
+    "respostas": [
+      "{u} Bora! 🎁 Me chama no direct que eu te mando o kit com os 10 pedidos.",
+      "{u} Show! 🎁 Já te mando o kit no direct."
+    ],
+    "direct": "Oi! Aqui é da NEX.IA 👋 Aqui está o seu kit grátis: 10 pedidos prontos para o Claude 🎁\n\n👉 https://academianexia.ia.br/kit\n\nÉ só tocar em \"Copiar pedido\", trocar o que está em destaque pelo seu caso e colar no Claude. Se quiser ajuda para adaptar ao seu negócio, me conta o seu ramo aqui. ✍️"
   }
 }
