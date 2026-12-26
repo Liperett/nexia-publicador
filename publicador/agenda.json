@@ -1839,6 +1839,12 @@
       "quando": "2027-01-08 19:00",
       "tema": "VENDA: por onde começar: escolha um problema",
       "status": "pendente"
+    },
+    {
+      "id": "carrossel-203",
+      "quando": "2026-12-26 08:08",
+      "tema": "NOTÍCIA: o ChatGPT passa a criar efeitos sonoros, trilha instrumental e narração por texto, no Work e no Codex (OpenAI, 23/12)",
+      "status": "pendente"
     }
   ]
 }
