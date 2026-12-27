@@ -1917,5 +1917,15 @@
       "{u} Olha o seu direct, te mandei os detalhes sobre o som no ChatGPT. 📩"
     ],
     "direct": "Oi! Aqui é da NEX.IA 👋 Resumo da notícia:\n\nEm 23/12/2026, a OpenAI anunciou que o ChatGPT (no Work) e o Codex geram e combinam efeitos sonoros, sons de ambiente, música instrumental e fala com vozes sintéticas, em estéreo de alta fidelidade, para vídeos, animações e jogos. Você descreve o som e quando ele deve tocar, e ajusta pedindo a mudança.\n\nEstá liberado no mundo todo para os planos pagos do ChatGPT, no site e no computador, ligado por padrão para quem tem acesso. No ChatGPT, use o Work com raciocínio mais alto (não aparece no Instant). Valem os limites de uso do plano.\n\nLimites: sem músicas com letra ou cantadas, sem estilo de artista específico, sem clonar voz, sem editar áudio enviado e sem API.\n\nFonte: OpenAI (help.openai.com), consultada em 26/12/2026."
+  },
+  "carrossel-204": {
+    "palavras": [
+      "3D"
+    ],
+    "respostas": [
+      "{u} Mandei o resumo da notícia no seu direct! 🤖",
+      "{u} Olha o seu direct, te mandei os detalhes sobre o 3D Builds do Claude. 📩"
+    ],
+    "direct": "Oi! Aqui é da NEX.IA 👋 Resumo da notícia:\n\nEm 21/12/2026, a Anthropic lançou o Claude 3D Builds, em beta. Você descreve um objeto (ou envia foto, desenho ou arquivo de CAD) e o Claude cria um modelo 3D que você pode ajustar, testar com simulação e montar, com passo a passo.\n\nExporta STL e 3MF (impressão 3D) e STEP (outros programas de CAD). Está nos planos Pro, Max e Ultra, na web, no computador, no iPhone e no Android. É preciso ligar \"Criação e edição de arquivos\" em Configurações > Capacidades, e cada projeto gasta mais do limite de uso que um chat comum.\n\nAtenção: simulações são estimativas; se a falha puder machucar alguém, peça revisão de um profissional.\n\nFonte: Anthropic (claude.com e support.claude.com), consultadas em 27/12/2026."
   }
 }
