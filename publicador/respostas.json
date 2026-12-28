@@ -1927,5 +1927,15 @@
       "{u} Olha o seu direct, te mandei os detalhes sobre o 3D Builds do Claude. 📩"
     ],
     "direct": "Oi! Aqui é da NEX.IA 👋 Resumo da notícia:\n\nEm 21/12/2026, a Anthropic lançou o Claude 3D Builds, em beta. Você descreve um objeto (ou envia foto, desenho ou arquivo de CAD) e o Claude cria um modelo 3D que você pode ajustar, testar com simulação e montar, com passo a passo.\n\nExporta STL e 3MF (impressão 3D) e STEP (outros programas de CAD). Está nos planos Pro, Max e Ultra, na web, no computador, no iPhone e no Android. É preciso ligar \"Criação e edição de arquivos\" em Configurações > Capacidades, e cada projeto gasta mais do limite de uso que um chat comum.\n\nAtenção: simulações são estimativas; se a falha puder machucar alguém, peça revisão de um profissional.\n\nFonte: Anthropic (claude.com e support.claude.com), consultadas em 27/12/2026."
+  },
+  "carrossel-205": {
+    "palavras": [
+      "LOGIN"
+    ],
+    "respostas": [
+      "{u} Mandei o resumo da notícia no seu direct! 🤖",
+      "{u} Olha o seu direct, te mandei os detalhes sobre os logins salvos do Claude. 📩"
+    ],
+    "direct": "Oi! Aqui é da NEX.IA 👋 Resumo da notícia:\n\nEm 18/12/2026, a Anthropic lançou, em beta, os logins salvos para as tarefas de navegador do Claude. Você entra em um site, marca \"Salvar para a próxima vez\" e, nas próximas tarefas, o navegador na nuvem do Claude entra nesse site por você. O Claude não vê o campo de senha ao entrar.\n\nNo modo padrão (Perguntar sempre), você aprova cada entrada com a sua passkey e a Anthropic não tem a chave da senha. No modo Sempre permitir, o Claude entra sem perguntar, mas a Anthropic guarda a chave e consegue abrir a senha. A senha salva expira em 90 dias.\n\nDisponível aos poucos, em beta, nos planos Pro, Max e Ultra, só nos EUA, na web, no Mac e no iPhone (ainda não no Android, no Windows nem no Claude no Chrome). Muitos bancos e logins únicos não podem ser salvos, e o recurso não substitui o seu gerenciador de senhas.\n\nFonte: Anthropic (claude.com e support.claude.com), consultadas em 28/12/2026."
   }
 }
