@@ -1937,5 +1937,15 @@
       "{u} Olha o seu direct, te mandei os detalhes sobre os logins salvos do Claude. 📩"
     ],
     "direct": "Oi! Aqui é da NEX.IA 👋 Resumo da notícia:\n\nEm 18/12/2026, a Anthropic lançou, em beta, os logins salvos para as tarefas de navegador do Claude. Você entra em um site, marca \"Salvar para a próxima vez\" e, nas próximas tarefas, o navegador na nuvem do Claude entra nesse site por você. O Claude não vê o campo de senha ao entrar.\n\nNo modo padrão (Perguntar sempre), você aprova cada entrada com a sua passkey e a Anthropic não tem a chave da senha. No modo Sempre permitir, o Claude entra sem perguntar, mas a Anthropic guarda a chave e consegue abrir a senha. A senha salva expira em 90 dias.\n\nDisponível aos poucos, em beta, nos planos Pro, Max e Ultra, só nos EUA, na web, no Mac e no iPhone (ainda não no Android, no Windows nem no Claude no Chrome). Muitos bancos e logins únicos não podem ser salvos, e o recurso não substitui o seu gerenciador de senhas.\n\nFonte: Anthropic (claude.com e support.claude.com), consultadas em 28/12/2026."
+  },
+  "carrossel-206": {
+    "palavras": [
+      "RECORD"
+    ],
+    "respostas": [
+      "{u} Mandei o resumo da notícia no seu direct! 🤖",
+      "{u} Olha o seu direct, te mandei os detalhes sobre o Record do Copilot. 📩"
+    ],
+    "direct": "Oi! Aqui é da NEX.IA 👋 Resumo da notícia:\n\nNas notas de versão do Microsoft 365 Copilot (atualizadas em 15/12/2026), a Microsoft listou o Record no app do Microsoft 365 Copilot para Android e iOS. Ele captura conversas presenciais ou notas de voz e entrega uma transcrição e um resumo no Copilot Chat.\n\nCada gravação pode ir até 120 minutos e continua em segundo plano quando você troca de app. Você abre o Record pelo menu de mais (+) da caixa de mensagem do Copilot Chat ou segurando o botão Ditar.\n\nExige licença do Microsoft 365 Copilot, e as gravações são enviadas ao OneDrive for Business antes de a transcrição e o resumo serem gerados. A nota de versão não traz datas de liberação. Avise as pessoas e peça o consentimento antes de gravar uma conversa.\n\nFonte: Microsoft (learn.microsoft.com, notas de versão do Microsoft 365 Copilot), consultadas em 29/12/2026."
   }
 }
