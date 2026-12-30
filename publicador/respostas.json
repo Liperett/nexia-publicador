@@ -1947,5 +1947,15 @@
       "{u} Olha o seu direct, te mandei os detalhes sobre o Record do Copilot. 📩"
     ],
     "direct": "Oi! Aqui é da NEX.IA 👋 Resumo da notícia:\n\nNas notas de versão do Microsoft 365 Copilot (atualizadas em 15/12/2026), a Microsoft listou o Record no app do Microsoft 365 Copilot para Android e iOS. Ele captura conversas presenciais ou notas de voz e entrega uma transcrição e um resumo no Copilot Chat.\n\nCada gravação pode ir até 120 minutos e continua em segundo plano quando você troca de app. Você abre o Record pelo menu de mais (+) da caixa de mensagem do Copilot Chat ou segurando o botão Ditar.\n\nExige licença do Microsoft 365 Copilot, e as gravações são enviadas ao OneDrive for Business antes de a transcrição e o resumo serem gerados. A nota de versão não traz datas de liberação. Avise as pessoas e peça o consentimento antes de gravar uma conversa.\n\nFonte: Microsoft (learn.microsoft.com, notas de versão do Microsoft 365 Copilot), consultadas em 29/12/2026."
+  },
+  "carrossel-207": {
+    "palavras": [
+      "ARQUIVO"
+    ],
+    "respostas": [
+      "{u} Mandei o resumo da notícia no seu direct! 🤖",
+      "{u} Olha o seu direct, te mandei os detalhes sobre o envio de arquivos do Claude. 📩"
+    ],
+    "direct": "Oi! Aqui é da NEX.IA 👋 Resumo da notícia:\n\nEm 18/12/2026, a Anthropic liberou para todos a transferência de arquivos com conectores no Claude. Você pede para o Claude enviar um arquivo a um app conectado (por exemplo, uma apresentação que ele criou, para a sua nuvem) ou para salvar um arquivo que o app oferece.\n\nNos chats, dá para enviar até 10 arquivos por vez, com 500 MB no total; para salvar, o limite é 500 MB por arquivo e 10 por vez (30 MB por arquivo no plano grátis). O Claude envia arquivos, não pastas, e pergunta antes do primeiro envio ou da primeira busca em cada app.\n\nEstá ligado nos planos Pro, Max e Ultra. No grátis, funciona só em chats e ainda chega aos poucos. Em Team e Enterprise, um dono precisa ligar em Configurações da organização > Conectores. Só funciona com apps do diretório de conectores que adicionaram suporte a arquivos, e um arquivo vindo de um app pode conter texto feito para enganar o Claude, então conecte só apps confiáveis.\n\nFonte: Anthropic (claude.com, changelog \"Transfer files with connectors\", e support.claude.com), consultados em 30/12/2026."
   }
 }
