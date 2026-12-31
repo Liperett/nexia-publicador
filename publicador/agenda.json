@@ -2024,7 +2024,17 @@
       "id": "carrossel-208",
       "quando": "2026-12-31 08:09",
       "tema": "NOTÍCIA: a Anthropic tira do Claude Desktop um teste antifraude que coletava dados do aparelho e apaga o que coletou (Anthropic, 31/12)",
-      "status": "pendente"
+      "status": "publicado",
+      "instagram": {
+        "id": "18150375223610060",
+        "link": "https://www.instagram.com/p/DhnGVuaAFZV/",
+        "em": "2026-12-31 08:16"
+      },
+      "facebook": {
+        "id": "1522281487990574_1834432101820309",
+        "link": "https://www.facebook.com/1522281487990574_1834432101820309",
+        "em": "2026-12-31 08:16"
+      }
     }
   ]
 }
