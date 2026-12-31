@@ -1957,5 +1957,15 @@
       "{u} Olha o seu direct, te mandei os detalhes sobre o envio de arquivos do Claude. 📩"
     ],
     "direct": "Oi! Aqui é da NEX.IA 👋 Resumo da notícia:\n\nEm 18/12/2026, a Anthropic liberou para todos a transferência de arquivos com conectores no Claude. Você pede para o Claude enviar um arquivo a um app conectado (por exemplo, uma apresentação que ele criou, para a sua nuvem) ou para salvar um arquivo que o app oferece.\n\nNos chats, dá para enviar até 10 arquivos por vez, com 500 MB no total; para salvar, o limite é 500 MB por arquivo e 10 por vez (30 MB por arquivo no plano grátis). O Claude envia arquivos, não pastas, e pergunta antes do primeiro envio ou da primeira busca em cada app.\n\nEstá ligado nos planos Pro, Max e Ultra. No grátis, funciona só em chats e ainda chega aos poucos. Em Team e Enterprise, um dono precisa ligar em Configurações da organização > Conectores. Só funciona com apps do diretório de conectores que adicionaram suporte a arquivos, e um arquivo vindo de um app pode conter texto feito para enganar o Claude, então conecte só apps confiáveis.\n\nFonte: Anthropic (claude.com, changelog \"Transfer files with connectors\", e support.claude.com), consultados em 30/12/2026."
+  },
+  "carrossel-208": {
+    "palavras": [
+      "PRIVACIDADE"
+    ],
+    "respostas": [
+      "{u} Mandei o resumo da notícia no seu direct! 🤖",
+      "{u} Olha o seu direct, te mandei os detalhes sobre o teste que a Anthropic removeu do Claude Desktop. 📩"
+    ],
+    "direct": "Oi! Aqui é da NEX.IA 👋 Resumo da notícia:\n\nA Anthropic atualizou o Claude Desktop para remover um teste de prevenção a fraude que rodou de 15 a 27/12/2026 em menos de 10% das contas Free, Pro, Max e Ultra que usam o app. Não rodou em Team, Enterprise, API, Claude Code no terminal nem no Claude for Government; uma conta pessoal usada em computador de trabalho pode ter sido incluída.\n\nO teste coletou dados do aparelho: identificadores (com hash), hardware, sistema e configurações de segurança, rede (inclusive VPN ou proxy), região, se há acesso remoto ou gestão por empresa ou escola, e se certas ferramentas estavam instaladas. A Anthropic diz que não leu conversas, documentos nem o que foi digitado.\n\nO teste foi desligado, os dados estão sendo apagados (salvo exigência legal) e você não precisa pedir. Os apps de celular tinham código parecido, já desligado. Para remover o código inativo, atualize o Claude Desktop (mínimo 20.3155.2 no canal estável); em computador gerenciado, fale com o TI.\n\nFonte: Anthropic (support.claude.com, \"Removing a fraud prevention test from Claude\"), consultada em 31/12/2026."
   }
 }
