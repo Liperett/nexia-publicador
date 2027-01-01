@@ -1874,7 +1874,17 @@
       "id": "carrossel-318",
       "quando": "2027-01-01 19:00",
       "tema": "VENDA: comece o ano com um plano simples",
-      "status": "pendente"
+      "status": "publicado",
+      "instagram": {
+        "id": "18124352477089632",
+        "link": "https://www.instagram.com/p/Dhq07YrjX43/",
+        "em": "2027-01-01 19:01"
+      },
+      "facebook": {
+        "id": "1522281487990574_1836366874960165",
+        "link": "https://www.facebook.com/1522281487990574_1836366874960165",
+        "em": "2027-01-01 19:01"
+      }
     },
     {
       "id": "carrossel-309",
