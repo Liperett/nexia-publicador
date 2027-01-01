@@ -1967,5 +1967,15 @@
       "{u} Olha o seu direct, te mandei os detalhes sobre o teste que a Anthropic removeu do Claude Desktop. 📩"
     ],
     "direct": "Oi! Aqui é da NEX.IA 👋 Resumo da notícia:\n\nA Anthropic atualizou o Claude Desktop para remover um teste de prevenção a fraude que rodou de 15 a 27/12/2026 em menos de 10% das contas Free, Pro, Max e Ultra que usam o app. Não rodou em Team, Enterprise, API, Claude Code no terminal nem no Claude for Government; uma conta pessoal usada em computador de trabalho pode ter sido incluída.\n\nO teste coletou dados do aparelho: identificadores (com hash), hardware, sistema e configurações de segurança, rede (inclusive VPN ou proxy), região, se há acesso remoto ou gestão por empresa ou escola, e se certas ferramentas estavam instaladas. A Anthropic diz que não leu conversas, documentos nem o que foi digitado.\n\nO teste foi desligado, os dados estão sendo apagados (salvo exigência legal) e você não precisa pedir. Os apps de celular tinham código parecido, já desligado. Para remover o código inativo, atualize o Claude Desktop (mínimo 20.3155.2 no canal estável); em computador gerenciado, fale com o TI.\n\nFonte: Anthropic (support.claude.com, \"Removing a fraud prevention test from Claude\"), consultada em 31/12/2026."
+  },
+  "carrossel-209": {
+    "palavras": [
+      "VOZ"
+    ],
+    "respostas": [
+      "{u} Mandei o resumo da notícia no seu direct! 🤖",
+      "{u} Olha o seu direct, te mandei os detalhes sobre o Outlook por voz com o Copilot. 📩"
+    ],
+    "direct": "Oi! Aqui é da NEX.IA 👋 Resumo da notícia:\n\nNas notas de versão do Microsoft 365 Copilot, atualizadas em 15/12/2026, entrou a triagem da caixa de entrada por voz no Outlook para celular. A página de ajuda da Microsoft chama o recurso de Voice catch-up.\n\nO Copilot resume os e-mails não lidos e as próximas reuniões por voz. Você pode interromper para perguntar mais sobre um e-mail e pedir para marcar com bandeira, fixar, marcar como lido, arquivar, apagar ou criar um rascunho de resposta.\n\nFunciona no Outlook para Android e iPhone, versão 5.2645.0 ou mais nova. Para começar, abra o Copilot no Outlook pela lista de mensagens e toque em Voice catch-up.\n\nAtenção: a nota de versão não traz datas de liberação e está na lista do Microsoft 365 Copilot, então confira com quem cuida do seu Microsoft 365 se a sua conta tem acesso. Leia sempre o rascunho antes de enviar.\n\nFonte: Microsoft (learn.microsoft.com e support.microsoft.com), 15/12/2026."
   }
 }
