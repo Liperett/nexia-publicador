@@ -1858,7 +1858,17 @@
       "id": "carrossel-303",
       "quando": "2027-01-01 06:00",
       "tema": "SÉRIE Claude em 60 segundos #44: Monte o plano do mês",
-      "status": "pendente"
+      "status": "publicado",
+      "instagram": {
+        "id": "18131894671910005",
+        "link": "https://www.instagram.com/p/DhpbrUbn-Wi/",
+        "em": "2027-01-01 06:01"
+      },
+      "facebook": {
+        "id": "1522281487990574_1835701575026695",
+        "link": "https://www.facebook.com/1522281487990574_1835701575026695",
+        "em": "2027-01-01 06:01"
+      }
     },
     {
       "id": "carrossel-318",
