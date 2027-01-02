@@ -1890,7 +1890,17 @@
       "id": "carrossel-309",
       "quando": "2027-01-02 06:00",
       "tema": "SÉRIE Claude em 60 segundos #50: Prepare o treinamento de um funcionário novo",
-      "status": "pendente"
+      "status": "publicado",
+      "instagram": {
+        "id": "18106182740534889",
+        "link": "https://www.instagram.com/p/DhsAfYQjRr-/",
+        "em": "2027-01-02 06:01"
+      },
+      "facebook": {
+        "id": "1522281487990574_1836823928247793",
+        "link": "https://www.facebook.com/1522281487990574_1836823928247793",
+        "em": "2027-01-02 06:01"
+      }
     },
     {
       "id": "carrossel-324",
