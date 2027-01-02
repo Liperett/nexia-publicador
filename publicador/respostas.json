@@ -1977,5 +1977,15 @@
       "{u} Olha o seu direct, te mandei os detalhes sobre o Outlook por voz com o Copilot. 📩"
     ],
     "direct": "Oi! Aqui é da NEX.IA 👋 Resumo da notícia:\n\nNas notas de versão do Microsoft 365 Copilot, atualizadas em 15/12/2026, entrou a triagem da caixa de entrada por voz no Outlook para celular. A página de ajuda da Microsoft chama o recurso de Voice catch-up.\n\nO Copilot resume os e-mails não lidos e as próximas reuniões por voz. Você pode interromper para perguntar mais sobre um e-mail e pedir para marcar com bandeira, fixar, marcar como lido, arquivar, apagar ou criar um rascunho de resposta.\n\nFunciona no Outlook para Android e iPhone, versão 5.2645.0 ou mais nova. Para começar, abra o Copilot no Outlook pela lista de mensagens e toque em Voice catch-up.\n\nAtenção: a nota de versão não traz datas de liberação e está na lista do Microsoft 365 Copilot, então confira com quem cuida do seu Microsoft 365 se a sua conta tem acesso. Leia sempre o rascunho antes de enviar.\n\nFonte: Microsoft (learn.microsoft.com e support.microsoft.com), 15/12/2026."
+  },
+  "carrossel-331": {
+    "palavras": [
+      "CUSTO"
+    ],
+    "respostas": [
+      "{u} Mandei o resumo da notícia no seu direct! 🤖",
+      "{u} Olha o seu direct, te mandei os detalhes sobre o novo preço da API do Gemini Flash. 📩"
+    ],
+    "direct": "Oi! Aqui é da NEX.IA 👋 Resumo da notícia:\n\nNa página oficial de preços de IA generativa do Google Cloud, o Gemini 3.8 Flash tinha preço promocional até 31/12/2026. Desde 1º/01/2027 vale o preço padrão, o dobro.\n\nPor 1 milhão de tokens: entrada de US$ 0,75 para US$ 1,50; saída de US$ 3,75 para US$ 7,50; texto em cache de US$ 0,075 para US$ 0,15. No lote (batch), a entrada foi de US$ 0,375 para US$ 0,75.\n\nVale para quem usa a IA por API, em sistemas e automações. Os modelos Gemini 3.5 Flash-Lite e 3.1 Flash-Lite não trazem mudança de preço marcada para 1º de janeiro na página. Valores em dólar, endpoint global.\n\nSe um sistema seu usa o Gemini por API, confira a fatura e o modelo usado.\n\nFonte: Google Cloud (cloud.google.com), consultada em 02/01/2027."
   }
 }
